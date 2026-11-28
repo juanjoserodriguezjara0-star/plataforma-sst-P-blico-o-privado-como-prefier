@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plataforma SST – TecnoSoluciones Digitales S.A.S.</title>
+  <meta name="description" content="Plataforma de Seguridad y Salud en el Trabajo: matriz de peligros, pausas activas, temporizador de fatiga, galería antes/después, glosario, puesto ideal y lista de chequeo QA.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="glosario_sst.css">
+  <link rel="stylesheet" href="app.css">
+  <link rel="stylesheet" href="act5.css">
+  <link rel="stylesheet" href="impresion.css" media="print">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+
+  <div class="app">
+  <aside id="menu" class="menu" aria-label="Navegación principal">
+    <a class="marca" href="#/inicio" aria-label="Ir al inicio">
+      <span class="marca-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span>
+      <span class="marca-txt"><strong>Plataforma SST</strong><small>TecnoSoluciones Digitales S.A.S.</small></span>
+    </a>
+    <nav class="menu-lista" aria-label="Módulos">
+      <a href="#/inicio" data-ruta="inicio"><i data-ico="home"></i>Inicio</a>
+      <a href="#/matriz" data-ruta="matriz"><i data-ico="matriz"></i>Matriz de peligros</a>
+      <a href="#/pausas" data-ruta="pausas"><i data-ico="pausas"></i>Pausas activas</a>
+      <a href="#/temporizador" data-ruta="temporizador"><i data-ico="reloj"></i>Temporizador de fatiga</a>
+      <a href="#/galeria" data-ruta="galeria"><i data-ico="galeria"></i>Galería antes/después</a>
+      <a href="#/glosario" data-ruta="glosario"><i data-ico="libro"></i>Glosario SST</a>
+      <a href="#/puesto" data-ruta="puesto"><i data-ico="silla"></i>Puesto de trabajo ideal</a>
+      <a href="#/qa" data-ruta="qa"><i data-ico="check"></i>Lista de chequeo QA</a>
+      <a href="#/info" data-ruta="info"><i data-ico="info"></i>Información del proyecto</a>
+      <p class="menu-grupo">Actividad 4 (detalle)</p>
+      <a href="#/peligros" data-ruta="peligros" class="sub">Registro de peligros</a>
+      <a href="#/plan" data-ruta="plan" class="sub">Plan de mejora</a>
+      <a href="#/flujogramas" data-ruta="flujogramas" class="sub">Flujogramas</a>
+    </nav>
+  </aside>
+  <div class="principal">
+  <header class="topbar">
+    <button id="btn-menu" class="btn-menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <span class="top-tit" id="top-tit">Inicio</span>
+    <a id="mini-timer" class="mini-timer" href="#/temporizador" aria-label="Temporizador de fatiga" title="Temporizador de fatiga">
+      <span class="mt-ico" aria-hidden="true"></span><span id="mini-timer-txt">Temporizador detenido</span>
+    </a>
+  </header>
+  <div id="alertas" class="alertas" role="region" aria-label="Alertas de descanso" aria-live="polite"></div>
+
+  <div id="contenido" tabindex="-1">
+
+    <!-- INICIO -->
+    <section id="vista-inicio" class="vista" data-vista="inicio" hidden>
+      <div class="hero">
+        <div class="wrap">
+          <p class="eyebrow">SENA · Seguridad y Salud en el Trabajo</p>
+          <h1>Plataforma SST</h1>
+          <p class="lead"><strong>TecnoSoluciones Digitales S.A.S.</strong> · desarrollo de software, diseño web, aplicaciones y soporte técnico · 10 trabajadores. Reúne el glosario (Act. 2), el registro de peligros, el plan de mejora y los flujogramas (Act. 4), y las herramientas de la Actividad 5.</p>
+          <div class="hero-btns"><a class="btn-hero" href="#/qa">Iniciar lista de chequeo QA</a><a class="btn-hero sec" href="#/temporizador">Abrir temporizador de fatiga</a></div>
+        </div>
+      </div>
+      <div class="wrap pagina">
+        <div id="indicadores" class="kpis" aria-label="Indicadores"></div>
+        <div class="doble">
+          <div id="estado-pausas" class="panel" aria-live="polite"></div>
+          <div id="estado-qa" class="panel"></div>
+        </div>
+        <h2 class="sec-tit">Módulos</h2>
+        <div id="accesos" class="accesos"></div>
+        <div id="graficos" class="graficos"></div>
+        <p class="aviso-fotos" id="aviso-fotos"></p>
+      </div>
+    </section>
+
+    <!-- GLOSARIO (Actividad 2) – ids y estructura originales -->
+    <section id="vista-glosario" class="vista" data-vista="glosario" hidden>
+      <div class="hero">
+        <div class="wrap">
+          <p class="eyebrow">Actividad 2 · RAP 01 · SENA</p>
+          <h1>Glosario de Seguridad y Salud en el Trabajo</h1>
+          <p class="lead">30 términos explicados con situaciones reales de <strong>TecnoSoluciones Digitales S.A.S.</strong>, una empresa de desarrollo de software con 10 trabajadores.</p>
+          <div class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+            <input id="buscador" type="search" placeholder="Buscar un término…" aria-label="Buscar en el glosario" autocomplete="off">
+          </div>
+        </div>
+      </div>
+      <div class="wrap pagina">
+        <nav id="filtros" class="chips" aria-label="Filtrar por categoría"></nav>
+        <p id="contador" class="count" role="status" aria-live="polite"></p>
+        <section id="tarjetas" class="grid" aria-label="Términos del glosario"></section>
+        <p id="vacio" class="empty" hidden>No se encontraron términos con esa búsqueda. Prueba con otra palabra o cambia la categoría.</p>
+        <p id="error" class="error" hidden></p>
+      </div>
+    </section>
+
+    <!-- PELIGROS -->
+    <section id="vista-peligros" class="vista" data-vista="peligros" hidden>
+      <div class="hero">
+        <div class="wrap">
+          <p class="eyebrow">Actividad 4 · RAP 02 · SENA</p>
+          <h1>Registro de peligros SST</h1>
+          <p class="lead">25 peligros identificados en las áreas de la empresa, con su categoría, condición insegura, trabajadores expuestos, consecuencias y posible ATEL.</p>
+          <div class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+            <input id="bus-peligros" type="search" placeholder="Buscar por número, nombre, área o texto…" aria-label="Buscar peligros" autocomplete="off">
+          </div>
+        </div>
+      </div>
+      <div class="wrap pagina">
+        <div class="barra-filtros">
+          <nav id="fil-peligros" class="chips" aria-label="Filtrar peligros por categoría de riesgo"></nav>
+          <label class="sel">Área
+            <select id="area-peligros"></select>
+          </label>
+        </div>
+        <p id="cont-peligros" class="count" role="status" aria-live="polite"></p>
+        <section id="lista-peligros" class="grid" aria-label="Peligros registrados"></section>
+        <p id="vacio-peligros" class="empty" hidden>No hay peligros con esos filtros.</p>
+      </div>
+    </section>
+
+    <!-- PLAN -->
+    <section id="vista-plan" class="vista" data-vista="plan" hidden>
+      <div class="hero">
+        <div class="wrap">
+          <p class="eyebrow">Actividad 4 · RAP 02 · SENA</p>
+          <h1>Plan de mejora</h1>
+          <p class="lead">25 planes con la situación <strong>antes</strong> y la intervención <strong>después</strong>, aplicando la jerarquía de controles: eliminación, sustitución, ingeniería, administrativos y EPP.</p>
+          <div class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+            <input id="bus-plan" type="search" placeholder="Buscar por número, peligro, medida o responsable…" aria-label="Buscar en el plan de mejora" autocomplete="off">
+          </div>
+        </div>
+      </div>
+      <div class="wrap pagina">
+        <div class="barra-filtros">
+          <nav id="fil-plan-cat" class="chips" aria-label="Filtrar por categoría de riesgo"></nav>
+        </div>
+        <div class="barra-filtros">
+          <nav id="fil-plan-prio" class="chips" aria-label="Filtrar por prioridad"></nav>
+          <div class="vistas-tab" role="group" aria-label="Forma de visualización">
+            <button type="button" id="modo-fichas" class="chip" aria-pressed="true">Fichas</button>
+            <button type="button" id="modo-tabla" class="chip" aria-pressed="false">Tabla general</button>
+          </div>
+        </div>
+        <p id="cont-plan" class="count" role="status" aria-live="polite"></p>
+        <section id="lista-plan" class="grid" aria-label="Planes de mejora"></section>
+        <div id="tabla-plan" class="tabla-caja" hidden></div>
+        <p id="vacio-plan" class="empty" hidden>No hay planes con esos filtros.</p>
+      </div>
+    </section>
+
+    <!-- FLUJOGRAMAS -->
+    <section id="vista-flujogramas" class="vista" data-vista="flujogramas" hidden>
+      <div class="hero">
+        <div class="wrap">
+          <p class="eyebrow">Actividad 4 · RAP 04 · SENA</p>
+          <h1>Flujogramas de emergencias</h1>
+          <p class="lead">Tres protocolos en diagrama de actividades con carriles (swimlanes), actores, decisiones SÍ/NO, flechas de secuencia, inicio y fin.</p>
+        </div>
+      </div>
+      <div class="wrap pagina">
+        <nav id="sel-flujo" class="chips" aria-label="Elegir protocolo"></nav>
+        <div id="flujo-detalle"></div>
+      </div>
+    </section>
+
+    <!-- MATRIZ -->
+    <section id="vista-matriz" class="vista" data-vista="matriz" hidden>
+      <div class="hero"><div class="wrap">
+        <p class="eyebrow">Actividad 5 · Matriz interactiva</p>
+        <h1>Matriz de peligros</h1>
+        <p class="lead">Los 25 peligros de la Actividad 4 con su nivel de riesgo (prioridad cualitativa), área, expuestos, consecuencias, medidas y responsables.</p>
+        <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+          <input id="bus-matriz" type="search" placeholder="Buscar por número, nombre o descripción…" aria-label="Buscar en la matriz de peligros" autocomplete="off"></div>
+      </div></div>
+      <div class="wrap pagina">
+        <div id="matriz-resumen" class="kpis kpis-chicos"></div>
+        <div class="barra-filtros"><nav id="fil-matriz-nivel" class="chips" aria-label="Filtrar por nivel de riesgo"></nav>
+          <div class="vistas-tab"><button type="button" class="btn" id="matriz-csv">Exportar CSV</button></div></div>
+        <div class="barra-filtros"><nav id="fil-matriz-tipo" class="chips" aria-label="Filtrar por tipo de peligro"></nav>
+          <label class="sel">Área<select id="area-matriz"></select></label></div>
+        <p id="cont-matriz" class="count" role="status" aria-live="polite"></p>
+        <div class="tabla-caja"><table class="tabla matriz" id="tabla-matriz"></table></div>
+        <p id="vacio-matriz" class="empty" hidden>No hay peligros con esos filtros.</p>
+        <p class="nota-pend"><strong>Datos pendientes:</strong> la Actividad 4 no incluye valoración GTC 45 (nivel de deficiencia, exposición, probabilidad, consecuencia ni nivel de riesgo numérico) ni un inventario de controles existentes; por eso aparecen como «Pendiente». El nivel de riesgo mostrado es la prioridad cualitativa de la Actividad 4 y debe validarse con el Responsable de SST.</p>
+      </div>
+    </section>
+
+    <!-- PAUSAS -->
+    <section id="vista-pausas" class="vista" data-vista="pausas" hidden>
+      <div class="hero"><div class="wrap">
+        <p class="eyebrow">Actividad 5 · Bienestar</p>
+        <h1>Pausas activas</h1>
+        <p class="lead">Quince ejercicios para programadores y personal que trabaja muchas horas frente al computador: manos y muñecas, cuello y tronco, y vista.</p>
+      </div></div>
+      <div class="wrap pagina">
+        <p class="aviso-seg" id="aviso-pausas"></p>
+        <nav id="fil-pausas" class="chips" aria-label="Categoría de ejercicios"></nav>
+        <div id="rutina" class="panel rutina"></div>
+        <div id="lista-pausas" class="grid ej-grid"></div>
+      </div>
+    </section>
+
+    <!-- TEMPORIZADOR -->
+    <section id="vista-temporizador" class="vista" data-vista="temporizador" hidden>
+      <div class="hero"><div class="wrap">
+        <p class="eyebrow">Actividad 5 · Prevención de fatiga</p>
+        <h1>Temporizador de fatiga</h1>
+        <p class="lead">Recordatorios de descanso visual (regla 20-20-20) y de pausa activa. Sigue funcionando mientras navegas por otros módulos.</p>
+      </div></div>
+      <div class="wrap pagina">
+        <div id="timer-panel" class="timer-grid"></div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section id="vista-galeria" class="vista" data-vista="galeria" hidden>
+      <div class="hero"><div class="wrap">
+        <p class="eyebrow">Actividad 5 · Evidencia visual</p>
+        <h1>Galería antes / después</h1>
+        <p class="lead">Compara la situación antes y después de la intervención de cada peligro. Las imágenes son ilustraciones de referencia, no fotografías reales de la empresa.</p>
+        <div class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+          <input id="bus-galeria" type="search" placeholder="Buscar por número, peligro o área…" aria-label="Buscar en la galería" autocomplete="off"></div>
+      </div></div>
+      <div class="wrap pagina">
+        <div id="gal-cobertura" class="panel"></div>
+        <nav id="fil-galeria" class="chips" aria-label="Filtrar por cobertura visual"></nav>
+        <p id="cont-galeria" class="count" role="status" aria-live="polite"></p>
+        <div class="gal-layout">
+          <div id="gal-lista" class="gal-lista" role="listbox" aria-label="Peligros con imágenes"></div>
+          <div id="gal-visor" class="gal-visor" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PUESTO IDEAL -->
+    <section id="vista-puesto" class="vista" data-vista="puesto" hidden>
+      <div class="hero"><div class="wrap">
+        <p class="eyebrow">Actividad 5 · Ergonomía</p>
+        <h1>Puesto de trabajo ideal para un desarrollador de software</h1>
+        <p class="lead">Propuesta de un puesto ergonómico con sus componentes identificados. Toca un componente de la ilustración para ver sus recomendaciones.</p>
+      </div></div>
+      <div class="wrap pagina">
+        <div class="puesto-layout">
+          <figure id="puesto-fig" class="puesto-fig"></figure>
+          <div id="puesto-detalle" class="panel" aria-live="polite"></div>
+        </div>
+        <div id="puesto-apartados" class="apartados"></div>
+        <h2 class="sec-tit">Marco normativo: qué es obligatorio y qué es recomendación</h2>
+        <div class="tabla-caja"><table class="tabla" id="puesto-marco"></table></div>
+        <p class="nota-pend" id="puesto-nota"></p>
+      </div>
+    </section>
+
+    <!-- QA -->
+    <section id="vista-qa" class="vista" data-vista="qa" hidden>
+      <div class="hero"><div class="wrap">
+        <p class="eyebrow">Actividad 5 · Auditoría</p>
+        <h1>Lista de chequeo QA</h1>
+        <p class="lead">Evalúa ergonomía física y cognitiva, riesgo psicosocial, fatiga visual y seguridad del puesto. La evaluación la realiza la persona usuaria: ninguna respuesta viene marcada.</p>
+      </div></div>
+      <div class="wrap pagina">
+        <div class="qa-layout">
+          <div>
+            <div class="panel qa-datos">
+              <label>Puesto o área evaluada<input id="qa-puesto" type="text" maxlength="80" placeholder="Ej.: Desarrollo de software"></label>
+              <label>Evaluador<input id="qa-evaluador" type="text" maxlength="80" placeholder="Nombre de quien evalúa"></label>
+            </div>
+            <div id="qa-form"></div>
+          </div>
+          <aside id="qa-resultados" class="panel qa-res" aria-live="polite"></aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- INFO -->
+    <section id="vista-info" class="vista" data-vista="info" hidden>
+      <div class="hero"><div class="wrap">
+        <p class="eyebrow">Plataforma SST</p>
+        <h1>Información del proyecto</h1>
+        <p class="lead">Alcance, estado de cada actividad, cobertura visual, límites conocidos y cómo ejecutar y publicar la aplicación.</p>
+      </div></div>
+      <div class="wrap pagina"><div id="info-cuerpo" class="info"></div></div>
+    </section>
+
+  </div>
+
+  <!-- Ficha emergente -->
+  <dialog id="modal" class="modal" aria-labelledby="modal-titulo">
+    <div class="modal-caja">
+      <div class="modal-cab">
+        <h2 id="modal-titulo"></h2>
+        <button type="button" id="modal-cerrar" class="btn-ico" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="modal-cuerpo" class="modal-cuerpo"></div>
+      <div class="modal-pie">
+        <button type="button" id="modal-ant" class="btn">← Anterior</button>
+        <button type="button" id="modal-sig" class="btn">Siguiente →</button>
+      </div>
+    </div>
+  </dialog>
+
+  <footer class="foot">
+    <div class="wrap">
+      <p>Glosario elaborado a partir del Decreto 1072 de 2015, la Ley 1562 de 2012 y las resoluciones 0312 de 2019, 2646 de 2008, 2013 de 1986, 1401 de 2007, 2764 de 2022 y 3461 de 2025. Cada tarjeta indica si la definición es legal, práctica o mixta. Las recomendaciones técnicas de la Actividad 4 no son por sí mismas obligaciones legales; la prioridad de cada plan es un criterio cualitativo que debe validar el Responsable de SST.</p>
+    </div>
+  </footer>
+
+  </div><!-- /principal -->
+  </div><!-- /app -->
+
+  <script src="glosario_sst.js"></script>
+  <script src="act5.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
