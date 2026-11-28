@@ -1,0 +1,11 @@
+# Render Blueprint: sitio estático (sin build)
+services:
+  - type: web
+    runtime: static
+    name: plataforma-sst-tecnosoluciones
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+    buildCommand: echo "Sitio estático: no requiere compilación"
