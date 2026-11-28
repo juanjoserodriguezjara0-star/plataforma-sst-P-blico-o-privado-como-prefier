@@ -1,0 +1,10 @@
+{
+  "name": "plataforma-sst-tecnosoluciones",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma SST de TecnoSoluciones Digitales S.A.S. (sitio estático: HTML, CSS y JavaScript)",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "test": "python pruebas/pruebas_actividad5.py"
+  }
+}
