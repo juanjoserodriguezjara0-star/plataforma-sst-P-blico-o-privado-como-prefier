@@ -1,0 +1,1000 @@
+{
+ "empresa": "TecnoSoluciones Digitales S.A.S.",
+ "nota": "Registro fotográfico pendiente: las fotos del antes y después se incorporan después. Para mostrar una foto escriba su ruta en \"ruta\" (ej.: \"fotos/01_antes_....jpg\").",
+ "peligros": [
+  {
+   "numero": 1,
+   "nombre": "Silla sin soporte lumbar y postura inadecuada",
+   "categoria": "Biomecánico",
+   "area": "Desarrollo de software",
+   "descripcion": "Un desarrollador trabaja sentado en una silla de espaldar bajo y sin soporte lumbar. Tiene la espalda encorvada, la cabeza proyectada hacia la pantalla y las caderas deslizadas hacia el borde del asiento. La silla no tiene ajuste de altura visible.",
+   "peligro": "Postura sostenida con la columna sin apoyo, por un puesto de trabajo que no se ajusta al trabajador.",
+   "condicion": "Condición insegura: mobiliario que no corresponde a las características del puesto. Acto inseguro asociado: sentarse al borde del asiento y sin apoyar la espalda.",
+   "expuestos": "Desarrolladores (backend y frontend), líder de desarrollo y analista QA.",
+   "consecuencias": "Dolor lumbar y cervical, contracturas musculares y fatiga. Si la exposición continúa, puede derivar en lesiones de disco o desórdenes musculoesqueléticos.",
+   "atel": "Enfermedad laboral: desórdenes musculoesqueléticos de columna (lumbalgia mecánica, cervicalgia).",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 1,
+     "lamina": 1,
+     "titulo": "Ergonomía del puesto de trabajo",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 21,
+     "lamina": 2,
+     "titulo": "Postura inadecuada y dolor cervical",
+     "ajuste": "exacta",
+     "nota": ""
+    }
+   ],
+   "foto_antes": {
+    "archivo": "01_antes_silla_sin_soporte_lumbar_y_postura.jpg",
+    "ruta": "fotos/01_antes_silla_sin_soporte_lumbar_y_postura.jpg",
+    "debe_mostrar": "Plano medio lateral del puesto de un desarrollador con silla básica de espaldar bajo, espalda encorvada y pantalla al frente. Se debe notar la ausencia de soporte lumbar.",
+    "estado": "insertada",
+    "origen": "lámina 1, situación 1",
+    "ancho": 356,
+    "alto": 310,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "01_despues_silla_sin_soporte_lumbar_y_postura.jpg",
+    "ruta": "fotos/01_despues_silla_sin_soporte_lumbar_y_postura.jpg",
+    "debe_mostrar": "Mismo ángulo, escritorio y monitor, con una silla ergonómica de respaldo alto con soporte lumbar y el trabajador sentado con la espalda apoyada y los pies en el piso.",
+    "estado": "insertada",
+    "origen": "lámina 1, situación 1",
+    "ancho": 368,
+    "alto": 310,
+    "nota": ""
+   },
+   "plan": {
+    "situacion_inicial": "El puesto usa una silla genérica de bajo costo, sin soporte lumbar ni regulación de altura o de apoyabrazos. El desarrollador pasa entre seis y ocho horas en esa postura.",
+    "posibles_accidentes_enfermedades": "Incapacidades por dolor de espalda, baja en la productividad y posibles reclamaciones por enfermedad laboral.",
+    "situacion_final": "Cada puesto cuenta con silla ergonómica regulable en altura, con soporte lumbar, apoyabrazos ajustables y base de cinco ruedas. El trabajador apoya la espalda, mantiene los pies en el piso y las rodillas a unos 90°.",
+    "medida": "Reemplazar las sillas sin soporte lumbar por sillas ergonómicas certificadas y capacitar a cada usuario en el ajuste de su puesto. Incluir una revisión ergonómica anual.",
+    "jerarquia": "Sustitución",
+    "complemento": "Control administrativo: capacitación en higiene postural.",
+    "recursos": "Cinco a seis sillas ergonómicas, una hora de capacitación y el formato de inspección ergonómica.",
+    "responsable": "Gerente general (compra) y Responsable de SST (capacitación y seguimiento).",
+    "resultado": "Postura neutra durante la jornada y reducción de las molestias de espalda reportadas.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "La exposición es diaria y afecta a gran parte del equipo, pero el daño aparece de forma gradual.",
+    "norma": "Decreto 1072/2015 (art. 2.2.4.6.24); GTC 45"
+   }
+  },
+  {
+   "numero": 2,
+   "nombre": "Uso prolongado del computador sin pausas activas",
+   "categoria": "Biomecánico",
+   "area": "Desarrollo de software",
+   "descripcion": "Una desarrolladora lleva varias horas frente a dos monitores, con la mirada fija y las manos en el teclado. En el escritorio hay tazas vacías y el reloj de la pared marca que no se ha levantado desde la mañana.",
+   "peligro": "Posición estática prolongada y movimientos repetitivos de manos y cuello, sin interrupciones planificadas.",
+   "condicion": "Acto inseguro: permanecer sentado y concentrado por periodos largos sin pausa. Condición insegura: no existe programación formal de pausas.",
+   "expuestos": "Todo el equipo de desarrollo, soporte técnico, administrativa y comercial.",
+   "consecuencias": "Fatiga muscular, rigidez de cuello y hombros, hormigueo en manos y molestias lumbares al final del día.",
+   "atel": "Enfermedad laboral: trastornos musculoesqueléticos de cuello, hombro y mano (cervicalgia, tendinitis).",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 2,
+     "lamina": 1,
+     "titulo": "Posturas prolongadas",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 3,
+     "lamina": 1,
+     "titulo": "Uso prolongado del computador",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 23,
+     "lamina": 2,
+     "titulo": "Falta de pausas en la jornada",
+     "ajuste": "exacta",
+     "nota": ""
+    }
+   ],
+   "foto_antes": {
+    "archivo": "02_antes_uso_prolongado_del_computador_sin_pausas.jpg",
+    "ruta": "fotos/02_antes_uso_prolongado_del_computador_sin_pausas.jpg",
+    "debe_mostrar": "Vista trasera o lateral de un desarrollador frente a dos monitores, con mirada fija, sin ninguna señal de pausa y con un reloj de pared visible.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 23",
+    "ancho": 366,
+    "alto": 332,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "02_despues_uso_prolongado_del_computador_sin_pausas.jpg",
+    "ruta": "fotos/02_despues_uso_prolongado_del_computador_sin_pausas.jpg",
+    "debe_mostrar": "Mismo espacio, con el trabajador de pie haciendo estiramientos junto al escritorio y un cartel de pausas activas visible en la pared.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 23",
+    "ancho": 354,
+    "alto": 328,
+    "nota": ""
+   },
+   "plan": {
+    "situacion_inicial": "El equipo trabaja por sprints con fechas de entrega ajustadas y no tiene un espacio fijo para las pausas activas. Nadie recuerda levantarse durante el día.",
+    "posibles_accidentes_enfermedades": "Mayor ausentismo por molestias osteomusculares y pérdida de concentración que genera errores en el código.",
+    "situacion_final": "Hay una pausa activa programada de cinco a diez minutos dos veces al día. Un aviso en pantalla recuerda levantarse cada dos horas, y en el área hay un cartel con la rutina de estiramientos.",
+    "medida": "Programar pausas activas guiadas, configurar recordatorios en el equipo y reorganizar las tareas para alternar trabajo sentado con otras actividades.",
+    "jerarquia": "Controles administrativos",
+    "complemento": "Ingeniería: recordatorio automático configurado en los equipos.",
+    "recursos": "Cartel de rutina, software de recordatorio gratuito y 20 minutos diarios de la jornada.",
+    "responsable": "Responsable de SST (programa) y Líder de desarrollo (cumplimiento en el equipo).",
+    "resultado": "Pausas cumplidas diariamente y disminución de los reportes de dolor cervical y de manos.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "Es una exposición generalizada y de bajo costo de corrección. El efecto es acumulativo.",
+    "norma": "Ley 1355 de 2009, art. 5 (pausas activas); Decreto 1072/2015"
+   }
+  },
+  {
+   "numero": 3,
+   "nombre": "Mouse y teclado en posición que tensiona las muñecas",
+   "categoria": "Biomecánico",
+   "area": "Área administrativa",
+   "descripcion": "La administrativa usa el teclado y el mouse sobre el borde de un escritorio alto. Tiene las muñecas dobladas hacia arriba, los hombros elevados y los antebrazos sin apoyo. El teclado está inclinado con las patas levantadas.",
+   "peligro": "Posturas forzadas de muñeca y hombro por la altura inadecuada del escritorio y la ubicación de los periféricos.",
+   "condicion": "Condición insegura: superficie de trabajo de altura inadecuada. Acto inseguro: teclear con la muñeca extendida.",
+   "expuestos": "Administrativa, comercial, soporte técnico y desarrolladores.",
+   "consecuencias": "Dolor y hormigueo en muñecas y dedos, pérdida de fuerza de agarre y molestias en los hombros.",
+   "atel": "Enfermedad laboral: síndrome del túnel carpiano y tendinitis de muñeca.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 22,
+     "lamina": 2,
+     "titulo": "Uso incorrecto del mouse y teclado",
+     "ajuste": "exacta",
+     "nota": ""
+    }
+   ],
+   "foto_antes": {
+    "archivo": "03_antes_mouse_y_teclado_en_posicion_que.jpg",
+    "ruta": "fotos/03_antes_mouse_y_teclado_en_posicion_que.jpg",
+    "debe_mostrar": "Primer plano de las manos sobre el teclado y el mouse, con las muñecas dobladas hacia arriba y el escritorio alto.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 22",
+    "ancho": 358,
+    "alto": 330,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "03_despues_mouse_y_teclado_en_posicion_que.jpg",
+    "ruta": "fotos/03_despues_mouse_y_teclado_en_posicion_que.jpg",
+    "debe_mostrar": "Mismo encuadre, con teclado en bandeja, mouse vertical, apoyamuñecas y las muñecas rectas.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 22",
+    "ancho": 356,
+    "alto": 330,
+    "nota": ""
+   },
+   "plan": {
+    "situacion_inicial": "El escritorio es fijo y alto, y el mouse queda lejos del cuerpo. No hay apoyamuñecas ni bandeja para el teclado.",
+    "posibles_accidentes_enfermedades": "Incapacidades prolongadas por cirugía o tratamiento del túnel carpiano en los casos avanzados.",
+    "situacion_final": "El teclado y el mouse están a la altura del codo, en una bandeja o escritorio regulable. Las muñecas quedan en posición neutra y los antebrazos apoyados, con un mouse de forma ergonómica.",
+    "medida": "Instalar una bandeja de teclado o ajustar el escritorio, y suministrar mouse ergonómico y apoyamuñecas. Capacitar en la posición correcta de las manos.",
+    "jerarquia": "Controles de ingeniería",
+    "complemento": "Control administrativo: capacitación y pausas de estiramiento de manos.",
+    "recursos": "Bandejas o escritorio regulable, mouse vertical, apoyamuñecas y una hora de capacitación.",
+    "responsable": "Gerente general (adquisición) y Responsable de SST (ajuste de los puestos).",
+    "resultado": "Muñecas en posición neutra y reducción de las molestias en manos.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "Hay riesgo de lesión permanente si se prolonga, pero la corrección es sencilla.",
+    "norma": "Decreto 1477/2014 (tabla de enfermedades laborales); GTC 45"
+   }
+  },
+  {
+   "numero": 4,
+   "nombre": "Cuarto de servidores con ventilación deficiente",
+   "categoria": "Físico",
+   "area": "Cuarto de servidores",
+   "descripcion": "El cuarto de servidores es pequeño, cerrado y sin extracción de aire. Los racks están pegados a la pared y la puerta permanece cerrada. Un termómetro de pared marca una temperatura alta y no hay equipo de aire acondicionado visible.",
+   "peligro": "Acumulación de calor por falta de ventilación y refrigeración de los equipos.",
+   "condicion": "Condición insegura: ventilación y refrigeración insuficientes.",
+   "expuestos": "Soporte técnico y cualquier trabajador que ingrese; la continuidad del negocio también queda expuesta.",
+   "consecuencias": "Fatiga por calor y mareo en el personal que ingresa. También hay mayor probabilidad de sobrecalentamiento de los equipos y de incendio.",
+   "atel": "Accidente de trabajo: golpe de calor o desmayo del técnico. Enfermedad laboral: efectos del estrés térmico.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 6,
+     "lamina": 1,
+     "titulo": "Riesgo de incendio (servidores)",
+     "ajuste": "parcial",
+     "nota": "muestra un rack con equipos apilados, no la falta de ventilación"
+    },
+    {
+     "situacion": 9,
+     "lamina": 1,
+     "titulo": "Temperatura inadecuada",
+     "ajuste": "parcial",
+     "nota": "muestra la temperatura de una oficina, no la del cuarto de servidores"
+    },
+    {
+     "situacion": 26,
+     "lamina": 2,
+     "titulo": "Climatización inadecuada",
+     "ajuste": "parcial",
+     "nota": "muestra la temperatura de una oficina, no la del cuarto de servidores"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "04_antes_cuarto_de_servidores_con_ventilacion_deficiente.jpg",
+    "ruta": "fotos/04_antes_cuarto_de_servidores_con_ventilacion_deficiente.jpg",
+    "debe_mostrar": "Interior del cuarto de servidores con racks pegados a la pared, puerta cerrada, termómetro con temperatura alta y sin aire acondicionado.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 1, columna 1",
+    "ancho": 365,
+    "alto": 239,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "04_despues_cuarto_de_servidores_con_ventilacion_deficiente.jpg",
+    "ruta": "fotos/04_despues_cuarto_de_servidores_con_ventilacion_deficiente.jpg",
+    "debe_mostrar": "Mismo ángulo, con equipo de climatización instalado, racks separados de la pared, sensor de temperatura y la puerta señalizada.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 1, columna 2",
+    "ancho": 368,
+    "alto": 239,
+    "nota": ""
+   },
+   "plan": {
+    "situacion_inicial": "Soporte técnico debe permanecer dentro de la sala para hacer mantenimiento. No hay medición de temperatura ni alarma.",
+    "posibles_accidentes_enfermedades": "Caída de servidores, pérdida de información y riesgo de incendio por sobrecalentamiento.",
+    "situacion_final": "El cuarto cuenta con aire acondicionado dedicado, extracción de aire, racks con separación de la pared y un sensor de temperatura con alarma. El técnico puede entrar sin sentir calor excesivo.",
+    "medida": "Instalar un sistema de climatización y extracción, con monitoreo de temperatura y alarma. Mantener un procedimiento de ingreso y limitar el tiempo de permanencia.",
+    "jerarquia": "Controles de ingeniería",
+    "complemento": "Control administrativo: procedimiento de ingreso y mantenimiento preventivo.",
+    "recursos": "Equipo de climatización, extractor, sensor con alarma e instalación por un contratista.",
+    "responsable": "Gerente general (inversión) y Soporte técnico (operación y monitoreo).",
+    "resultado": "Temperatura controlada y alarma activa ante variaciones.",
+    "prioridad": "Alta",
+    "justificacion_prioridad": "Combina riesgo para las personas, para los equipos y para la continuidad del negocio, con posibilidad de incendio.",
+    "norma": "Resolución 2400/1979 (condiciones ambientales); Decreto 1072/2015, art. 2.2.4.6.24"
+   }
+  },
+  {
+   "numero": 5,
+   "nombre": "Exposición a ruido constante de equipos de ventilación",
+   "categoria": "Físico",
+   "area": "Cuarto de servidores",
+   "descripcion": "Un técnico de soporte trabaja con un portátil sobre una mesa dentro del cuarto de servidores, junto a los ventiladores de los racks. Se lleva las manos al oído y el puesto no tiene aislamiento acústico.",
+   "peligro": "Ruido continuo de ventiladores y equipos de climatización en un espacio cerrado.",
+   "condicion": "Condición insegura: puesto fijo ubicado dentro de la fuente de ruido y sin barreras.",
+   "expuestos": "Soporte técnico, principalmente.",
+   "consecuencias": "Fatiga auditiva, dolor de cabeza, irritabilidad y falta de concentración. Con la exposición continuada, hay riesgo de pérdida auditiva.",
+   "atel": "Enfermedad laboral: hipoacusia neurosensorial inducida por ruido.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 8,
+     "lamina": 1,
+     "titulo": "Ruido de equipos",
+     "ajuste": "exacta",
+     "nota": ""
+    }
+   ],
+   "foto_antes": {
+    "archivo": "05_antes_exposicion_a_ruido_constante_de_equipos.jpg",
+    "ruta": "fotos/05_antes_exposicion_a_ruido_constante_de_equipos.jpg",
+    "debe_mostrar": "Técnico con un portátil sobre una mesa dentro del cuarto de servidores, junto a los racks con ventiladores, llevándose la mano al oído.",
+    "estado": "insertada",
+    "origen": "lámina 1, situación 8",
+    "ancho": 358,
+    "alto": 320,
+    "nota": "Muestra el ventilador de un rack en primer plano; no se ve al técnico en la sala."
+   },
+   "foto_despues": {
+    "archivo": "05_despues_exposicion_a_ruido_constante_de_equipos.jpg",
+    "ruta": "fotos/05_despues_exposicion_a_ruido_constante_de_equipos.jpg",
+    "debe_mostrar": "Mismo cuarto, sin mesa de trabajo, con paneles acústicos en la pared y el técnico en una zona contigua con puerta cerrada.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 1, columna 3",
+    "ancho": 366,
+    "alto": 239,
+    "nota": "Muestra los paneles acústicos y al técnico con audífonos en su puesto; no se ve la zona contigua con la puerta cerrada."
+   },
+   "plan": {
+    "situacion_inicial": "El puesto de soporte está dentro de la sala. No se ha hecho medición del nivel de ruido.",
+    "posibles_accidentes_enfermedades": "Reclamaciones por enfermedad laboral y baja en la atención a los clientes.",
+    "situacion_final": "El puesto de soporte se traslada a una zona contigua con aislamiento acústico. Los racks quedan con paneles de absorción, y el técnico solo ingresa para tareas puntuales.",
+    "medida": "Trasladar el puesto fuera de la sala, instalar paneles acústicos y mantener los ventiladores. Realizar una medición de ruido con sonómetro.",
+    "jerarquia": "Eliminación",
+    "complemento": "Ingeniería: paneles acústicos. EPP: protección auditiva solo para las tareas cortas dentro de la sala.",
+    "recursos": "Mesa y puesto nuevos, paneles acústicos, sonómetro (medición) y protección auditiva.",
+    "responsable": "Gerente general (traslado) y Responsable de SST (medición y seguimiento).",
+    "resultado": "Exposición eliminada en la jornada y nivel de ruido verificado.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "Hay una persona principalmente expuesta y el daño es gradual, pero irreversible si se llega a la pérdida auditiva.",
+    "norma": "Resolución 2400/1979; Decreto 1072/2015, art. 2.2.4.6.24"
+   }
+  },
+  {
+   "numero": 6,
+   "nombre": "Iluminación deficiente y reflejos en las pantallas",
+   "categoria": "Físico",
+   "area": "Soporte técnico",
+   "descripcion": "La luz de una ventana sin cortina incide de frente sobre los monitores y produce reflejos intensos. El resto del área tiene luminarias apagadas o con poca luz. El trabajador entrecierra los ojos.",
+   "peligro": "Deslumbramiento y bajo nivel de iluminación en el puesto de trabajo con pantallas.",
+   "condicion": "Condición insegura: iluminación inadecuada y pantallas orientadas hacia la luz.",
+   "expuestos": "Soporte técnico, desarrolladores y administrativa.",
+   "consecuencias": "Fatiga visual, ojos secos, dolor de cabeza y posturas forzadas del cuello para evitar el reflejo.",
+   "atel": "Enfermedad laboral: fatiga visual y síndrome visual informático.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 7,
+     "lamina": 1,
+     "titulo": "Iluminación inadecuada",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 25,
+     "lamina": 2,
+     "titulo": "Iluminación con reflejos en pantallas",
+     "ajuste": "exacta",
+     "nota": ""
+    }
+   ],
+   "foto_antes": {
+    "archivo": "06_antes_iluminacion_deficiente_y_reflejos_en_las.jpg",
+    "ruta": "fotos/06_antes_iluminacion_deficiente_y_reflejos_en_las.jpg",
+    "debe_mostrar": "Puesto de soporte con monitor que muestra un reflejo de la ventana, luminarias apagadas y el trabajador entrecerrando los ojos.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 25",
+    "ancho": 358,
+    "alto": 320,
+    "nota": "Muestra el reflejo de la ventana en el monitor; no se ve al trabajador."
+   },
+   "foto_despues": {
+    "archivo": "06_despues_iluminacion_deficiente_y_reflejos_en_las.jpg",
+    "ruta": "fotos/06_despues_iluminacion_deficiente_y_reflejos_en_las.jpg",
+    "debe_mostrar": "Mismo puesto, con persianas parcialmente cerradas, luminarias encendidas y el monitor sin reflejos.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 25",
+    "ancho": 364,
+    "alto": 320,
+    "nota": "Muestra el monitor sin reflejo y una lámpara de escritorio; no se ven las persianas del plan."
+   },
+   "plan": {
+    "situacion_inicial": "La ventana queda de frente a los puestos y no hay persianas. Dos luminarias están fundidas.",
+    "posibles_accidentes_enfermedades": "Disminución de la productividad, errores en el trabajo con pantallas y consultas médicas por molestias visuales.",
+    "situacion_final": "La ventana tiene persianas o película antirreflejo y los monitores quedan de lado respecto a ella. Las luminarias funcionan con difusores y el área queda con luz uniforme.",
+    "medida": "Instalar persianas regulables, reorientar los puestos, reponer luminarias y medir la iluminación con luxómetro según el reglamento técnico de iluminación.",
+    "jerarquia": "Controles de ingeniería",
+    "complemento": "Control administrativo: inspección trimestral de luminarias.",
+    "recursos": "Persianas, luminarias con difusor, luxómetro y mano de obra de instalación.",
+    "responsable": "Administrativa (mantenimiento) y Responsable de SST (medición).",
+    "resultado": "Pantallas sin reflejos y nivel de iluminación acorde con la tarea.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "Afecta a varios puestos, aunque el daño es reversible y la solución es de bajo costo.",
+    "norma": "Resolución 2400/1979; RETILAP (reglamento técnico de iluminación)"
+   }
+  },
+  {
+   "numero": 7,
+   "nombre": "Regleta eléctrica sobrecargada",
+   "categoria": "Eléctrico y de seguridad",
+   "area": "Área administrativa",
+   "descripcion": "Bajo un escritorio hay un tomacorriente con varias regletas encadenadas, cargadores, un calentador de agua pequeño y un ventilador conectados al mismo tomacorriente. La regleta está caliente y tiene el cable doblado.",
+   "peligro": "Sobrecarga de un circuito eléctrico por exceso de equipos y conexiones en cadena.",
+   "condicion": "Condición insegura: instalación insuficiente. Acto inseguro: conectar regletas una a otra y equipos de alto consumo.",
+   "expuestos": "Administrativa y demás trabajadores del área; toda la oficina ante un incendio.",
+   "consecuencias": "Sobrecalentamiento, cortocircuito, quemaduras, descargas eléctricas e incendio con riesgo de intoxicación por humo.",
+   "atel": "Accidente de trabajo: quemadura o contacto eléctrico. Posible incendio con lesiones múltiples.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 5,
+     "lamina": 1,
+     "titulo": "Sobrecarga eléctrica",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 4,
+     "lamina": 1,
+     "titulo": "Cables y regletas",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 39,
+     "lamina": 2,
+     "titulo": "Riesgo de incendio por acumulación",
+     "ajuste": "parcial",
+     "nota": "muestra la regleta junto a material combustible; el foco es el incendio por acumulación"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "07_antes_regleta_electrica_sobrecargada.jpg",
+    "ruta": "fotos/07_antes_regleta_electrica_sobrecargada.jpg",
+    "debe_mostrar": "Debajo de un escritorio, regletas encadenadas con múltiples cargadores y equipos conectados, cables doblados y una regleta con aspecto de recalentamiento.",
+    "estado": "insertada",
+    "origen": "lámina 1, situación 5",
+    "ancho": 358,
+    "alto": 318,
+    "nota": "Muestra una regleta con varios enchufes grandes; no se ven regletas encadenadas."
+   },
+   "foto_despues": {
+    "archivo": "07_despues_regleta_electrica_sobrecargada.jpg",
+    "ruta": "fotos/07_despues_regleta_electrica_sobrecargada.jpg",
+    "debe_mostrar": "Mismo ángulo, con tomacorrientes instalados en la pared, cables ordenados y sin regletas encadenadas.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 1, columna 4",
+    "ancho": 366,
+    "alto": 239,
+    "nota": "Muestra tomacorrientes en la pared y el cable recogido; el encuadre no es el mismo del ANTES."
+   },
+   "plan": {
+    "situacion_inicial": "La oficina tiene pocos tomacorrientes por puesto y se agregan regletas en cadena para conectar todo.",
+    "posibles_accidentes_enfermedades": "Daño de equipos, pérdida de información y suspensión de operaciones.",
+    "situacion_final": "Cada puesto tiene tomacorrientes suficientes, con circuito regulado y protecciones. No hay regletas encadenadas y los equipos de alto consumo se conectan a una toma dedicada.",
+    "medida": "Hacer revisar el circuito por un electricista certificado, instalar tomas adicionales y retirar las regletas encadenadas. Prohibir conectar equipos de alto consumo a regletas.",
+    "jerarquia": "Controles de ingeniería",
+    "complemento": "Control administrativo: norma interna de uso de regletas e inspección mensual.",
+    "recursos": "Electricista certificado, tomacorrientes con protecciones y señalización de la norma interna.",
+    "responsable": "Gerente general (contratación) y Responsable de SST (inspección).",
+    "resultado": "Circuito sin sobrecarga y sin regletas encadenadas.",
+    "prioridad": "Alta",
+    "justificacion_prioridad": "La probabilidad de incendio o de lesión grave es alta y alcanza a toda la oficina.",
+    "norma": "RETIE (Res. 40117/2024 del Ministerio de Minas y Energía); Decreto 1072/2015, art. 2.2.4.6.24"
+   }
+  },
+  {
+   "numero": 8,
+   "nombre": "Cables atravesados en la zona de circulación",
+   "categoria": "Eléctrico y de seguridad",
+   "area": "Zonas de circulación",
+   "descripcion": "Un cable de extensión cruza el pasillo entre el área de desarrollo y la sala de reuniones. No tiene canaleta ni cubierta. Un trabajador con una taza de café está a punto de pisarlo.",
+   "peligro": "Cables sueltos en el piso de una vía de tránsito, con riesgo de tropiezo y de daño del aislamiento.",
+   "condicion": "Condición insegura: cableado expuesto en la circulación.",
+   "expuestos": "Todos los trabajadores y visitantes.",
+   "consecuencias": "Caídas al mismo nivel, golpes, esguinces y fracturas. El cable pisado también puede dañarse y generar un contacto eléctrico.",
+   "atel": "Accidente de trabajo: caída al mismo nivel con lesión.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 12,
+     "lamina": 1,
+     "titulo": "Organización y orden (caídas)",
+     "ajuste": "parcial",
+     "nota": "muestra una caja y cables en el piso; el foco es el orden"
+    },
+    {
+     "situacion": 4,
+     "lamina": 1,
+     "titulo": "Cables y regletas",
+     "ajuste": "parcial",
+     "nota": "muestra cables enredados junto a la pared, no necesariamente en una zona de paso"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "08_antes_cables_atravesados_en_la_zona_de.jpg",
+    "ruta": "fotos/08_antes_cables_atravesados_en_la_zona_de.jpg",
+    "debe_mostrar": "Pasillo visto de frente con un cable de extensión cruzando el piso y un trabajador caminando con una taza hacia el cable.",
+    "estado": "insertada",
+    "origen": "lámina 1, situación 4",
+    "ancho": 364,
+    "alto": 314,
+    "nota": "Muestra cables sueltos en el piso junto a una regleta; no se ve un pasillo."
+   },
+   "foto_despues": {
+    "archivo": "08_despues_cables_atravesados_en_la_zona_de.jpg",
+    "ruta": "fotos/08_despues_cables_atravesados_en_la_zona_de.jpg",
+    "debe_mostrar": "Mismo pasillo, con el piso despejado y el cableado dentro de una canaleta pegada a la pared.",
+    "estado": "insertada",
+    "origen": "lámina 1, situación 4",
+    "ancho": 368,
+    "alto": 314,
+    "nota": "Muestra el cableado dentro de una canaleta bajo el escritorio."
+   },
+   "plan": {
+    "situacion_inicial": "La toma más cercana está lejos del puesto, y se usa un cable de extensión que atraviesa el paso.",
+    "posibles_accidentes_enfermedades": "Lesiones con incapacidad y obstáculo en caso de evacuación.",
+    "situacion_final": "El cable ya no cruza el pasillo. La toma se reubicó cerca del puesto y el cableado restante va por canaleta pegada a la pared, con una pasarela cubrecables solo donde sea inevitable.",
+    "medida": "Reubicar los tomacorrientes y organizar el cableado con canaleta. Hacer inspecciones de orden en las zonas de paso.",
+    "jerarquia": "Controles de ingeniería",
+    "complemento": "Control administrativo: inspección semanal de pasillos.",
+    "recursos": "Canaleta, tomas nuevas, cubrecables y mano de obra de instalación.",
+    "responsable": "Administrativa y Soporte técnico (instalación) y Responsable de SST (verificación).",
+    "resultado": "Pasillo libre de cables y con circulación segura.",
+    "prioridad": "Alta",
+    "justificacion_prioridad": "La probabilidad de tropiezo es alta en una zona de paso y además obstaculiza la evacuación.",
+    "norma": "Resolución 2400/1979 (vías de tránsito); Decreto 1072/2015, art. 2.2.4.6.24"
+   }
+  },
+  {
+   "numero": 9,
+   "nombre": "Equipos electrónicos con conexiones deterioradas",
+   "categoria": "Eléctrico y de seguridad",
+   "area": "Soporte técnico",
+   "descripcion": "Sobre la mesa de soporte hay un cargador con el cable pelado y cinta aislante improvisada. Una fuente de poder tiene la clavija torcida y un cable con el forro quebrado deja ver el conductor.",
+   "peligro": "Aislamiento deteriorado en cables, cargadores y clavijas de equipos energizados.",
+   "condicion": "Condición insegura: conductores sin aislamiento. Acto inseguro: usar equipos defectuosos.",
+   "expuestos": "Soporte técnico y trabajadores que manipulan los equipos.",
+   "consecuencias": "Contacto directo con partes energizadas, descarga eléctrica, quemaduras y arco eléctrico que puede iniciar un incendio.",
+   "atel": "Accidente de trabajo: contacto eléctrico con quemaduras o paro cardiorrespiratorio en un caso grave.",
+   "evidencia_visual_pendiente": true,
+   "referencia_lamina": [],
+   "foto_antes": {
+    "archivo": "09_antes_equipos_electronicos_con_conexiones_deterioradas.jpg",
+    "ruta": "fotos/09_antes_equipos_electronicos_con_conexiones_deterioradas.jpg",
+    "debe_mostrar": "Primer plano de un cargador y un cable con aislante roto y cinta improvisada sobre la mesa de soporte.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 2, columna 1",
+    "ancho": 365,
+    "alto": 242,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "09_despues_equipos_electronicos_con_conexiones_deterioradas.jpg",
+    "ruta": "fotos/09_despues_equipos_electronicos_con_conexiones_deterioradas.jpg",
+    "debe_mostrar": "Mismo encuadre, con cables y cargadores nuevos, ordenados, con etiqueta de revisión.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 2, columna 2",
+    "ancho": 368,
+    "alto": 242,
+    "nota": "Muestra el cable nuevo y ordenado; no se ve la etiqueta de revisión."
+   },
+   "plan": {
+    "situacion_inicial": "Los cables dañados se reparan con cinta y se siguen usando. No hay inspección de equipos.",
+    "posibles_accidentes_enfermedades": "Incendios, daño de equipos y lesiones eléctricas graves.",
+    "situacion_final": "Los cables, cargadores y fuentes dañados fueron retirados y reemplazados por elementos nuevos con certificación. Los equipos tienen clavijas en buen estado y una etiqueta de revisión.",
+    "medida": "Retirar de servicio los equipos defectuosos, reemplazar los cables y establecer una inspección periódica con registro. Prohibir las reparaciones con cinta.",
+    "jerarquia": "Sustitución",
+    "complemento": "Control administrativo: inspección y registro. Eliminación: retiro inmediato de los equipos defectuosos.",
+    "recursos": "Cables y cargadores nuevos, formato de inspección y etiquetas de revisión.",
+    "responsable": "Soporte técnico (revisión y reemplazo) y Responsable de SST (verificación).",
+    "resultado": "Ningún equipo con aislamiento dañado en uso.",
+    "prioridad": "Alta",
+    "justificacion_prioridad": "El contacto eléctrico puede causar lesiones graves o la muerte y la corrección es inmediata.",
+    "norma": "RETIE (Res. 40117/2024); Decreto 1072/2015, art. 2.2.4.6.24"
+   }
+  },
+  {
+   "numero": 10,
+   "nombre": "Extintor obstruido o sin acceso libre",
+   "categoria": "Eléctrico y de seguridad",
+   "area": "Zonas de circulación",
+   "descripcion": "Un extintor está colgado en la pared del pasillo, pero tiene cajas de archivo y una silla delante. No hay señal visible, y la manija queda detrás de las cajas.",
+   "peligro": "Imposibilidad de acceder rápidamente al extintor en un conato de incendio.",
+   "condicion": "Condición insegura: acceso al equipo de emergencia bloqueado y sin señalización.",
+   "expuestos": "Todos los trabajadores y visitantes.",
+   "consecuencias": "Retraso en el combate de un incendio incipiente, que puede crecer y causar quemaduras, intoxicación por humo y daños materiales.",
+   "atel": "Accidente de trabajo: quemaduras o inhalación de humo en una emergencia.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 15,
+     "lamina": 1,
+     "titulo": "Extintor y equipos de emergencia",
+     "ajuste": "parcial",
+     "nota": "muestra la ausencia del extintor, no un extintor obstruido"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "10_antes_extintor_obstruido_o_sin_acceso_libre.jpg",
+    "ruta": "fotos/10_antes_extintor_obstruido_o_sin_acceso_libre.jpg",
+    "debe_mostrar": "Pasillo con un extintor en la pared, cajas y una silla delante y ninguna señal visible.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 2, columna 3",
+    "ancho": 366,
+    "alto": 242,
+    "nota": "Muestra el extintor tapado por cajas y una silla; el encuadre es el de una esquina, no el de un pasillo."
+   },
+   "foto_despues": {
+    "archivo": "10_despues_extintor_obstruido_o_sin_acceso_libre.jpg",
+    "ruta": "fotos/10_despues_extintor_obstruido_o_sin_acceso_libre.jpg",
+    "debe_mostrar": "Mismo encuadre, con el extintor despejado, señalizado y con el piso demarcado.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 2, columna 4",
+    "ancho": 366,
+    "alto": 242,
+    "nota": "Muestra el extintor despejado en la pared; no se ve la señal ni el piso demarcado."
+   },
+   "plan": {
+    "situacion_inicial": "El pasillo se usa como bodega temporal y nadie revisa la zona del extintor.",
+    "posibles_accidentes_enfermedades": "Pérdida del local y de equipos, y sanciones por incumplir el plan de emergencias.",
+    "situacion_final": "El extintor queda a la vista, con un espacio libre al frente y una señal reflectiva sobre él. Las cajas se trasladaron a un archivo, y el piso tiene una marcación de la zona libre.",
+    "medida": "Retirar los objetos, señalizar y demarcar el área del extintor, y verificar en la inspección mensual que se mantenga libre y con la carga vigente.",
+    "jerarquia": "Eliminación",
+    "complemento": "Control administrativo: señalización e inspección mensual.",
+    "recursos": "Señal de extintor, cinta de demarcación y formato de inspección.",
+    "responsable": "Auxiliar general (retiro) y Responsable de SST (inspección).",
+    "resultado": "Extintor accesible en menos de unos segundos y señalizado.",
+    "prioridad": "Alta",
+    "justificacion_prioridad": "Es un equipo de respuesta ante emergencia y debe estar siempre disponible.",
+    "norma": "Decreto 1072/2015, art. 2.2.4.6.25; Resolución 0312/2019; NTC 2885 (extintores)"
+   }
+  },
+  {
+   "numero": 11,
+   "nombre": "Salida de emergencia parcialmente bloqueada",
+   "categoria": "Eléctrico y de seguridad",
+   "area": "Recepción",
+   "descripcion": "La puerta de salida de emergencia, junto a la recepción, tiene detrás un archivador y cajas apiladas que reducen el ancho libre. La señal de salida está tapada por un afiche.",
+   "peligro": "Reducción del paso y de la visibilidad de la salida de emergencia.",
+   "condicion": "Condición insegura: ruta de evacuación obstruida y salida sin señalización visible.",
+   "expuestos": "Los 10 trabajadores y los visitantes.",
+   "consecuencias": "Retraso en la evacuación, aglomeración, caídas y mayor número de víctimas en un incendio o un sismo.",
+   "atel": "Accidente de trabajo: lesiones por aglomeración o atrapamiento durante una evacuación.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 30,
+     "lamina": 2,
+     "titulo": "Rutas de evacuación obstruidas",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 14,
+     "lamina": 1,
+     "titulo": "Evacuación y señalización",
+     "ajuste": "parcial",
+     "nota": "muestra el pasillo sin señalización, no una salida bloqueada"
+    },
+    {
+     "situacion": 27,
+     "lamina": 2,
+     "titulo": "Falta de señalización de riesgos",
+     "ajuste": "parcial",
+     "nota": "muestra la falta de señales de riesgo y de salida, no una salida bloqueada"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "11_antes_salida_de_emergencia_parcialmente_bloqueada.jpg",
+    "ruta": "fotos/11_antes_salida_de_emergencia_parcialmente_bloqueada.jpg",
+    "debe_mostrar": "Puerta de salida de emergencia con un archivador y cajas delante, la señal de salida tapada por un afiche.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 30",
+    "ancho": 354,
+    "alto": 282,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "11_despues_salida_de_emergencia_parcialmente_bloqueada.jpg",
+    "ruta": "fotos/11_despues_salida_de_emergencia_parcialmente_bloqueada.jpg",
+    "debe_mostrar": "Misma puerta, con el paso libre, el cartel de SALIDA visible y el piso demarcado.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 30",
+    "ancho": 356,
+    "alto": 286,
+    "nota": ""
+   },
+   "plan": {
+    "situacion_inicial": "Se almacena material de oficina cerca de la puerta de salida por falta de espacio.",
+    "posibles_accidentes_enfermedades": "Responsabilidad de la empresa y mayor gravedad del evento.",
+    "situacion_final": "La puerta queda libre con un espacio de paso despejado y la señal de salida visible. El archivador se reubicó, y la puerta abre hacia la salida sin llave.",
+    "medida": "Retirar el material, demarcar la zona de salida y asignar un espacio de almacenamiento. Incluir la salida en las inspecciones y los simulacros.",
+    "jerarquia": "Eliminación",
+    "complemento": "Control administrativo: demarcación, inspección y simulacros.",
+    "recursos": "Espacio de archivo, señal de salida de emergencia y cinta de demarcación.",
+    "responsable": "Administrativa (reubicación) y Coordinador de evacuación (verificación).",
+    "resultado": "Salida libre y señalizada, verificada en cada inspección.",
+    "prioridad": "Alta",
+    "justificacion_prioridad": "La evacuación es la medida de protección principal en emergencias y no puede fallar.",
+    "norma": "Decreto 1072/2015, art. 2.2.4.6.25; Resolución 0312/2019; NSR-10 (título J)"
+   }
+  },
+  {
+   "numero": 12,
+   "nombre": "Productos de limpieza sin etiquetar ni almacenar correctamente",
+   "categoria": "Químico",
+   "area": "Baños y cuarto de aseo",
+   "descripcion": "En el estante del cuarto de aseo hay botellas de gaseosa reutilizadas con líquidos de limpieza sin etiqueta, junto a bolsas de comida. Algunos recipientes están destapados y en el piso, y no hay fichas de seguridad.",
+   "peligro": "Sustancias químicas sin identificación y almacenadas en envases inadecuados y sin separación.",
+   "condicion": "Condición insegura: envases sin rotular y almacenamiento sin orden. Acto inseguro: trasvasar a envases de bebidas.",
+   "expuestos": "Auxiliar general y cualquier persona que use el cuarto de aseo.",
+   "consecuencias": "Intoxicación por ingestión o por mezcla de productos incompatibles (por ejemplo, cloro y amoniaco), irritación de piel, ojos y vías respiratorias.",
+   "atel": "Accidente de trabajo: intoxicación o quemadura química. Enfermedad laboral: dermatitis por contacto.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 37,
+     "lamina": 2,
+     "titulo": "Herramientas de limpieza sin rotular",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 10,
+     "lamina": 1,
+     "titulo": "Riesgo químico (limpieza)",
+     "ajuste": "parcial",
+     "nota": "muestra frascos de limpieza dentro de un armario, no la falta de etiqueta"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "12_antes_productos_de_limpieza_sin_etiquetar_ni.jpg",
+    "ruta": "fotos/12_antes_productos_de_limpieza_sin_etiquetar_ni.jpg",
+    "debe_mostrar": "Estante del cuarto de aseo con botellas de gaseosa con líquidos sin etiqueta, recipientes destapados y productos en el piso.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 37",
+    "ancho": 356,
+    "alto": 272,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "12_despues_productos_de_limpieza_sin_etiquetar_ni.jpg",
+    "ruta": "fotos/12_despues_productos_de_limpieza_sin_etiquetar_ni.jpg",
+    "debe_mostrar": "Mismo estante, con un gabinete cerrado, envases originales rotulados y una ficha de seguridad visible.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 37",
+    "ancho": 362,
+    "alto": 272,
+    "nota": ""
+   },
+   "plan": {
+    "situacion_inicial": "Los productos se trasvasan a botellas de uso diario sin rotular y se guardan en el piso.",
+    "posibles_accidentes_enfermedades": "Intoxicaciones, daños de superficies y sanciones por manejo inadecuado de sustancias.",
+    "situacion_final": "Los productos están en sus envases originales con etiqueta, en un armario cerrado y ventilado, con bandeja de contención. Los productos incompatibles se guardan separados y las fichas de seguridad están visibles.",
+    "medida": "Rotular con el sistema globalmente armonizado, almacenar en gabinete ventilado, separar incompatibles y tener las fichas de datos de seguridad.",
+    "jerarquia": "Controles de ingeniería",
+    "complemento": "Control administrativo: capacitación en rotulado y fichas de seguridad.",
+    "recursos": "Gabinete con bandeja de contención, etiquetas SGA, fichas de seguridad y capacitación.",
+    "responsable": "Auxiliar general (orden) y Responsable de SST (rotulado y capacitación).",
+    "resultado": "Productos identificados, separados y almacenados con seguridad.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "El riesgo es real pero acotado a pocas personas, y el control es de bajo costo.",
+    "norma": "Decreto 1496/2018 (SGA); Resolución 0773/2021 (SGA en lugares de trabajo)"
+   }
+  },
+  {
+   "numero": 13,
+   "nombre": "Uso de productos de limpieza sin elementos de protección",
+   "categoria": "Químico",
+   "area": "Baños y cuarto de aseo",
+   "descripcion": "La auxiliar general limpia un baño con un producto concentrado, sin guantes ni gafas, con las mangas remangadas y en un espacio sin ventilación. Se ve vapor y la puerta está cerrada.",
+   "peligro": "Contacto de la piel, los ojos y las vías respiratorias con productos químicos irritantes.",
+   "condicion": "Acto inseguro: manipular químicos sin protección. Condición insegura: baño sin ventilación y producto concentrado.",
+   "expuestos": "Auxiliar general.",
+   "consecuencias": "Dermatitis, irritación ocular, tos y dificultad para respirar por inhalación de vapores.",
+   "atel": "Enfermedad laboral: dermatitis de contacto. Accidente de trabajo: salpicadura en los ojos.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 38,
+     "lamina": 2,
+     "titulo": "Uso de químicos sin protección",
+     "ajuste": "exacta",
+     "nota": ""
+    }
+   ],
+   "foto_antes": {
+    "archivo": "13_antes_uso_de_productos_de_limpieza_sin.jpg",
+    "ruta": "fotos/13_antes_uso_de_productos_de_limpieza_sin.jpg",
+    "debe_mostrar": "Auxiliar limpiando un baño con producto concentrado, con las manos sin protección, sin gafas y con la puerta cerrada.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 38",
+    "ancho": 354,
+    "alto": 270,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "13_despues_uso_de_productos_de_limpieza_sin.jpg",
+    "ruta": "fotos/13_despues_uso_de_productos_de_limpieza_sin.jpg",
+    "debe_mostrar": "Mismo baño, con ventana abierta, producto listo para usar y la auxiliar con guantes y gafas como complemento.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 38",
+    "ancho": 354,
+    "alto": 270,
+    "nota": ""
+   },
+   "plan": {
+    "situacion_inicial": "Los productos son concentrados y se mezclan a ojo. No hay EPP disponible ni procedimiento de limpieza.",
+    "posibles_accidentes_enfermedades": "Incapacidades y reclamaciones por enfermedad laboral.",
+    "situacion_final": "Se emplean productos listos para usar de menor peligrosidad, con dosificador. La puerta o ventana queda abierta durante la limpieza y la auxiliar usa guantes y gafas como protección complementaria.",
+    "medida": "Sustituir los concentrados por productos listos para usar de menor toxicidad, establecer el procedimiento de limpieza y entregar EPP con capacitación.",
+    "jerarquia": "Sustitución",
+    "complemento": "Administrativo: procedimiento y capacitación. EPP: guantes, gafas y tapabocas, solo como complemento.",
+    "recursos": "Productos de menor peligrosidad, dosificador, guantes, gafas y capacitación.",
+    "responsable": "Gerente general (compra) y Responsable de SST (procedimiento y EPP).",
+    "resultado": "Menor exposición química y uso correcto de la protección.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "Hay una persona expuesta de forma habitual y el control sustitutivo es simple.",
+    "norma": "Decreto 1496/2018 (SGA); Resolución 0773/2021; Decreto 1072/2015, art. 2.2.4.6.24"
+   }
+  },
+  {
+   "numero": 14,
+   "nombre": "Puesto de trabajo con acumulación de residuos y superficies contaminadas",
+   "categoria": "Biológico",
+   "area": "Área comercial",
+   "descripcion": "En un puesto comercial hay vasos usados, envolturas y restos de comida sobre el escritorio y el teclado. La caneca está llena y sin tapa, y el teclado tiene migas visibles.",
+   "peligro": "Presencia de microorganismos y vectores por residuos orgánicos y falta de limpieza de las superficies.",
+   "condicion": "Acto inseguro: comer en el puesto y dejar residuos. Condición insegura: canecas insuficientes y sin tapa.",
+   "expuestos": "Comercial y personal de los puestos contiguos.",
+   "consecuencias": "Infecciones gastrointestinales, alergias, y contaminación cruzada por el contacto de las manos con superficies sucias.",
+   "atel": "Enfermedad laboral: infecciones de origen biológico (gastroenteritis, afecciones respiratorias).",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 31,
+     "lamina": 2,
+     "titulo": "Desorden en el puesto de trabajo",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 34,
+     "lamina": 2,
+     "titulo": "Exposición a agentes biológicos",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 11,
+     "lamina": 1,
+     "titulo": "Riesgo biológico (residuos)",
+     "ajuste": "parcial",
+     "nota": "muestra una caneca con residuos, no un puesto de trabajo"
+    },
+    {
+     "situacion": 33,
+     "lamina": 2,
+     "titulo": "Gestión inadecuada de residuos",
+     "ajuste": "parcial",
+     "nota": "muestra la clasificación de residuos, no el puesto de trabajo"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "14_antes_puesto_de_trabajo_con_acumulacion_de.jpg",
+    "ruta": "fotos/14_antes_puesto_de_trabajo_con_acumulacion_de.jpg",
+    "debe_mostrar": "Escritorio con teclado, vasos y envolturas usadas, restos de comida y una caneca desbordada junto al puesto.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 34",
+    "ancho": 352,
+    "alto": 282,
+    "nota": "Muestra un teclado con residuos; no muestra la caneca."
+   },
+   "foto_despues": {
+    "archivo": "14_despues_puesto_de_trabajo_con_acumulacion_de.jpg",
+    "ruta": "fotos/14_despues_puesto_de_trabajo_con_acumulacion_de.jpg",
+    "debe_mostrar": "Mismo escritorio, despejado y limpio, con una caneca con tapa y el teclado sin residuos.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 34",
+    "ancho": 354,
+    "alto": 284,
+    "nota": "Muestra la limpieza de la superficie; no muestra la caneca con tapa."
+   },
+   "plan": {
+    "situacion_inicial": "No hay una rutina de aseo de los puestos ni canecas suficientes. Se come en el escritorio.",
+    "posibles_accidentes_enfermedades": "Ausentismo por enfermedad y una imagen deficiente ante los clientes.",
+    "situacion_final": "El escritorio queda despejado y limpio. Hay una caneca con tapa y bolsa por área, y el trabajador limpia la superficie al terminar la jornada con un producto desinfectante.",
+    "medida": "Establecer una norma de orden y aseo, dotar canecas con tapa, definir la limpieza diaria y prohibir comer en el puesto de trabajo.",
+    "jerarquia": "Controles administrativos",
+    "complemento": "Ingeniería: canecas con tapa y señalización de separación de residuos.",
+    "recursos": "Canecas con tapa, desinfectante, paños y una charla de orden y aseo.",
+    "responsable": "Auxiliar general (limpieza) y cada trabajador (su puesto), con seguimiento del Responsable de SST.",
+    "resultado": "Puestos limpios y sin residuos al cierre de la jornada.",
+    "prioridad": "Baja",
+    "justificacion_prioridad": "Es una exposición de baja gravedad que se corrige con hábitos y poca inversión.",
+    "norma": "Resolución 2400/1979; Resolución 0312/2019"
+   }
+  },
+  {
+   "numero": 15,
+   "nombre": "Zona de descanso con alimentos descompuestos y falta de higiene",
+   "categoria": "Biológico",
+   "area": "Espacio de descanso",
+   "descripcion": "En la nevera del espacio de descanso hay recipientes sin rotular, frutas y comida con moho, y derrames sin limpiar. El microondas tiene salpicaduras y el lavaplatos está sucio, con moscas cerca de la caneca.",
+   "peligro": "Alimentos descompuestos y superficies sucias que favorecen bacterias, hongos y plagas.",
+   "condicion": "Condición insegura: falta de limpieza y control de la zona. Acto inseguro: guardar alimentos sin rótulo ni sellado.",
+   "expuestos": "Los 10 trabajadores que usan la zona de descanso.",
+   "consecuencias": "Intoxicación alimentaria, diarrea, vómito y contaminación de otros alimentos.",
+   "atel": "Enfermedad laboral: gastroenteritis por manejo inadecuado de alimentos (posible enfermedad de origen biológico).",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 32,
+     "lamina": 2,
+     "titulo": "Consumo de alimentos en el puesto",
+     "ajuste": "parcial",
+     "nota": "muestra comida en el puesto de trabajo, no la zona de descanso ni alimentos descompuestos"
+    }
+   ],
+   "foto_antes": {
+    "archivo": "15_antes_zona_de_descanso_con_alimentos_descompuestos.jpg",
+    "ruta": "fotos/15_antes_zona_de_descanso_con_alimentos_descompuestos.jpg",
+    "debe_mostrar": "Interior de la nevera del espacio de descanso con recipientes sin rotular, alimentos con moho y un derrame, con el microondas sucio al lado.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 3, columna 1",
+    "ancho": 365,
+    "alto": 235,
+    "nota": ""
+   },
+   "foto_despues": {
+    "archivo": "15_despues_zona_de_descanso_con_alimentos_descompuestos.jpg",
+    "ruta": "fotos/15_despues_zona_de_descanso_con_alimentos_descompuestos.jpg",
+    "debe_mostrar": "Misma nevera, limpia y ordenada, con recipientes tapados y rotulados con fecha y el microondas limpio.",
+    "estado": "insertada",
+    "origen": "lámina 3, fila 3, columna 2",
+    "ancho": 368,
+    "alto": 235,
+    "nota": "Muestra la nevera y el microondas limpios y ordenados; no se ven rótulos con fecha."
+   },
+   "plan": {
+    "situacion_inicial": "Nadie es responsable de la limpieza de la nevera. Los alimentos se dejan sin fecha ni rótulo.",
+    "posibles_accidentes_enfermedades": "Intoxicaciones colectivas y ausentismo simultáneo del equipo.",
+    "situacion_final": "La nevera queda limpia y ordenada, con los alimentos tapados y rotulados con fecha. Las superficies, el microondas y el lavaplatos están limpios, y la caneca tiene tapa y pedal.",
+    "medida": "Asignar la limpieza semanal de la nevera con un cronograma y exigir el rótulo con fecha. Instalar canecas con tapa y pedal y hacer fumigación periódica.",
+    "jerarquia": "Controles administrativos",
+    "complemento": "Ingeniería: caneca con tapa y pedal, y repisas lavables.",
+    "recursos": "Cronograma de aseo, rótulos, canecas con pedal y servicio de control de plagas.",
+    "responsable": "Auxiliar general (aseo) y Administrativa (control del cronograma y del servicio de fumigación).",
+    "resultado": "Zona de descanso higiénica, sin alimentos vencidos ni plagas.",
+    "prioridad": "Media",
+    "justificacion_prioridad": "Afecta a todo el personal y puede causar una intoxicación colectiva, pero es de fácil corrección.",
+    "norma": "Resolución 2400/1979 (condiciones de higiene); Resolución 0312/2019"
+   }
+  },
+  {
+   "numero": 16,
+   "nombre": "Presión excesiva por entregas y fechas límite",
+   "categoria": "Psicosocial",
+   "area": "Desarrollo de software",
+   "descripcion": "Un desarrollador mira el reloj mientras tiene la pantalla llena de tickets pendientes. En un tablero se ven tareas atrasadas, y el líder de desarrollo exige la entrega de un cliente para el mismo día. Tiene el ceño fruncido y la postura tensa.",
+   "peligro": "Carga laboral y presión de tiempo por encima de la capacidad del equipo.",
+   "condicion": "Condición insegura: sobrecarga y plazos irreales. Acto inseguro: aceptar compromisos sin evaluar el esfuerzo.",
+   "expuestos": "Equipo de desarrollo, analista QA y líder de desarrollo.",
+   "consecuencias": "Estrés, ansiedad, irritabilidad, insomnio, errores de trabajo y conflictos dentro del equipo.",
+   "atel": "Enfermedad laboral: trastornos de ansiedad y estrés relacionados con el trabajo.",
+   "evidencia_visual_pendiente": false,
+   "referencia_lamina": [
+    {
+     "situacion": 17,
+     "lamina": 1,
+     "titulo": "Riesgo psicosocial (estrés)",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 24,
+     "lamina": 2,
+     "titulo": "Estrés por alta carga laboral",
+     "ajuste": "exacta",
+     "nota": ""
+    },
+    {
+     "situacion": 18,
+     "lamina": 1,
+     "titulo": "Carga de trabajo (organización)",
+     "ajuste": "exacta",
+     "nota": ""
+    }
+   ],
+   "foto_antes": {
+    "archivo": "16_antes_presion_excesiva_por_entregas_y_fechas.jpg",
+    "ruta": "fotos/16_antes_presion_excesiva_por_entregas_y_fechas.jpg",
+    "debe_mostrar": "Desarrollador frente a un monitor con muchas tareas pendientes, un tablero de tareas atrasadas y un reloj de pared marcando la hora límite, con postura tensa.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 24",
+    "ancho": 364,
+    "alto": 328,
+    "nota": "Muestra a un trabajador con las manos en la cabeza y un tablero de notas."
+   },
+   "foto_despues": {
+    "archivo": "16_despues_presion_excesiva_por_entregas_y_fechas.jpg",
+    "ruta": "fotos/16_despues_presion_excesiva_por_entregas_y_fechas.jpg",
+    "debe_mostrar": "Mismo lugar, con un tablero de sprints equilibrado y el trabajador con postura relajada en una conversación con el líder.",
+    "estado": "insertada",
+    "origen": "lámina 2, situación 24",
+    "ancho": 352,
+    "alto": 328,
+    "nota": "Muestra el plan de trabajo en una pantalla; no se ve al trabajador."
+   },
+   "plan": {
+    "situacion_inicial": "La planificación de los proyectos no considera la capacidad real del equipo, y los cambios de última hora son frecuentes.",
+    "posibles_accidentes_enfermedades": "Rotación de personal, retrasos y deterioro de la calidad del software.",
+    "situacion_final": "El tablero de tareas muestra una planificación de sprints con carga equilibrada y fechas negociadas con el cliente. Un espacio de reunión semanal permite reportar la carga, y el trabajador trabaja con ritmo normal.",
