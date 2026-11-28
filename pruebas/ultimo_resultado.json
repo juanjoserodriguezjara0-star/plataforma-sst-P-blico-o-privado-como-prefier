@@ -1,0 +1,1000 @@
+[
+ {
+  "prueba": "glosario intacto glosario_sst.css",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "glosario intacto glosario_sst.js",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "glosario intacto glosario_sst.json",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "25 peligros con numeración 1..25",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "contenido técnico de los 25 peligros sin cambios (hash)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "3 flujogramas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "15 ejercicios (5 por categoría)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "QA: 5 categorías y 32 preguntas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "puesto: 7 apartados A-G",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/01_antes_silla_sin_soporte_lumbar_y_postura.jpg H1",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H1 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/01_despues_silla_sin_soporte_lumbar_y_postura.jpg H1",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H1 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/02_antes_uso_prolongado_del_computador_sin_pausas.jpg H2",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H2 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/02_despues_uso_prolongado_del_computador_sin_pausas.jpg H2",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H2 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/03_antes_mouse_y_teclado_en_posicion_que.jpg H3",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H3 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/03_despues_mouse_y_teclado_en_posicion_que.jpg H3",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H3 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/04_antes_cuarto_de_servidores_con_ventilacion_deficiente.jpg H4",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H4 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/04_despues_cuarto_de_servidores_con_ventilacion_deficiente.jpg H4",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H4 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/05_antes_exposicion_a_ruido_constante_de_equipos.jpg H5",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H5 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/05_despues_exposicion_a_ruido_constante_de_equipos.jpg H5",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H5 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/06_antes_iluminacion_deficiente_y_reflejos_en_las.jpg H6",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H6 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/06_despues_iluminacion_deficiente_y_reflejos_en_las.jpg H6",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H6 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/07_antes_regleta_electrica_sobrecargada.jpg H7",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H7 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/07_despues_regleta_electrica_sobrecargada.jpg H7",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H7 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/08_antes_cables_atravesados_en_la_zona_de.jpg H8",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H8 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/08_despues_cables_atravesados_en_la_zona_de.jpg H8",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H8 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/09_antes_equipos_electronicos_con_conexiones_deterioradas.jpg H9",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H9 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/09_despues_equipos_electronicos_con_conexiones_deterioradas.jpg H9",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H9 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/10_antes_extintor_obstruido_o_sin_acceso_libre.jpg H10",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H10 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/10_despues_extintor_obstruido_o_sin_acceso_libre.jpg H10",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H10 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/11_antes_salida_de_emergencia_parcialmente_bloqueada.jpg H11",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H11 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/11_despues_salida_de_emergencia_parcialmente_bloqueada.jpg H11",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H11 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/12_antes_productos_de_limpieza_sin_etiquetar_ni.jpg H12",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H12 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/12_despues_productos_de_limpieza_sin_etiquetar_ni.jpg H12",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H12 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/13_antes_uso_de_productos_de_limpieza_sin.jpg H13",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H13 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/13_despues_uso_de_productos_de_limpieza_sin.jpg H13",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H13 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/14_antes_puesto_de_trabajo_con_acumulacion_de.jpg H14",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H14 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/14_despues_puesto_de_trabajo_con_acumulacion_de.jpg H14",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H14 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/15_antes_zona_de_descanso_con_alimentos_descompuestos.jpg H15",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H15 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/15_despues_zona_de_descanso_con_alimentos_descompuestos.jpg H15",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H15 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/16_antes_presion_excesiva_por_entregas_y_fechas.jpg H16",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H16 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/16_despues_presion_excesiva_por_entregas_y_fechas.jpg H16",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H16 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/18_antes_objetos_que_pueden_caer_durante_un.jpg H18",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H18 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/18_despues_objetos_que_pueden_caer_durante_un.jpg H18",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H18 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/19_antes_ventanales_y_elementos_que_pueden_desprenderse.jpg H19",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H19 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/19_despues_ventanales_y_elementos_que_pueden_desprenderse.jpg H19",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H19 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/21_antes_botiquin_primeros_auxilios_ausente_o_incompleto.jpg H21",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H21 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/21_despues_botiquin_primeros_auxilios_ausente_o_incompleto.jpg H21",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H21 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/22_antes_trabajadores_sin_induccion_ni_capacitacion_sst.jpg H22",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H22 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/22_despues_trabajadores_sin_induccion_ni_capacitacion_sst.jpg H22",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H22 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/23_antes_manipulacion_de_equipos_sin_epp.jpg H23",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H23 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/23_despues_manipulacion_de_equipos_sin_epp.jpg H23",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H23 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/24_antes_mobiliario_inestable_o_deteriorado.jpg H24",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H24 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/24_despues_mobiliario_inestable_o_deteriorado.jpg H24",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H24 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/25_antes_falta_de_capacitacion_para_emergencias.jpg H25",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H25 foto_antes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "archivo existe fotos/25_despues_falta_de_capacitacion_para_emergencias.jpg H25",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "nombre de archivo esperado H25 foto_despues",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "46 imágenes insertadas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "4 pendientes: 17 y 20 (antes y después)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "todo pendiente tiene motivo",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "50 imágenes individuales distintas existen? (46 archivos + 4 pendientes)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "H5: ANTES existente conservado",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "H7: ANTES existente conservado",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "menú: 12 enlaces",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a inicio",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra inicio",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a matriz",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra matriz",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a pausas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra pausas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a temporizador",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra temporizador",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a galeria",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra galeria",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a glosario",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra glosario",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a puesto",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra puesto",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a qa",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra qa",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a info",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra info",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a peligros",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra peligros",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a plan",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra plan",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "navegación a flujogramas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "título de barra flujogramas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "ruta desconocida vuelve a inicio",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "inicio: 6 indicadores",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "inicio: 25 peligros, 10 altos, 14 medios, 1 bajo, 30 términos, 46/50",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "inicio: nombre de empresa y plataforma",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "inicio: 11 accesos rápidos",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "inicio: estado de pausas y QA",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/matriz",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/pausas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/temporizador",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/galeria",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/glosario",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/puesto",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/qa",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/info",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/peligros",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/plan",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "acceso válido #/flujogramas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "botón QA del inicio abre la lista",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz: 25 filas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz: columnas pedidas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz filtro nivel Alta",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz filtro nivel Media",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz filtro nivel Baja",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz filtro tipo eléctrico = 9",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz filtros combinados coherentes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz: todas las filas visibles son tipo eléctrico y alto",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz filtro área servidores = 2",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz búsqueda texto (sin tildes ok)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz búsqueda sin tilde",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz búsqueda numérica 1 = solo el n.º 1",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz búsqueda numérica 10 = solo el n.º 10",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz sin resultados muestra mensaje",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz ordena por nivel (altos primero)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz orden numérico descendente",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "GTC 45 siempre «Pendiente» (no se inventan valores)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "controles existentes marcados como pendientes",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz abre la ficha correcta (H7)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz CSV: 25 filas + encabezado, columna GTC pendiente",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "matriz CSV respeta los filtros",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "pausas: 15 ejercicios",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "pausas: cada ejercicio con imagen, pasos, duración y seguridad",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "pausas: aviso de suspender si hay molestias",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "pausas categoría manos",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "pausas categoría cuello",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "pausas categoría vista",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "ejercicio: reloj inicial 0:30",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "ejercicio: cuenta regresiva (~0:20)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "ejercicio: pausa congela el tiempo",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "ejercicio: termina en 0:00",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "ejercicio: reiniciar vuelve a 0:30",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "rutina avanza al ejercicio 2",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "rutina: pausar congela",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "rutina: reiniciar vuelve al ejercicio 1",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "rutina completa finaliza",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "temporizador: valores sugeridos 20 / 20 / 60 / 5",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "temporizador: detenido al inicio",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "config inválida muestra error",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "config fuera de rango rechazada",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "config válida guardada",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "iniciar: estado trabajando y anillos con 5:00 y 1:00",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "cuenta regresiva (~4:30 pausa / ~0:30 visual)",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "pausar congela el tiempo restante",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "en pausa no se disparan alertas",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "reanudar retoma",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "cambiar de módulo no reinicia el temporizador",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "el minutero siguió descontando mientras navegaba",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "alerta visual 20-20-20 aparece",
+  "resultado": "OK",
+  "detalle": ""
+ },
+ {
+  "prueba": "alerta no bloquea la navegación",
+  "resultado": "OK",
+  "detalle": ""
