@@ -1,0 +1,703 @@
+{
+ "version": "1.0",
+ "empresa": "TecnoSoluciones Digitales S.A.S.",
+ "pausas": {
+  "categorias": [
+   {
+    "id": "manos",
+    "nombre": "Manos y muñecas",
+    "desc": "Alivian la carga de dedos, muñecas y antebrazos por uso de teclado y mouse."
+   },
+   {
+    "id": "cuello",
+    "nombre": "Cuello y tronco",
+    "desc": "Reducen la tensión de cuello, hombros y espalda por posturas sostenidas."
+   },
+   {
+    "id": "vista",
+    "nombre": "Vista",
+    "desc": "Previenen la fatiga visual por pantallas."
+   }
+  ],
+  "ejercicios": [
+   {
+    "id": "dedos",
+    "categoria": "manos",
+    "nombre": "Estiramiento de dedos",
+    "duracion_seg": 30,
+    "repeticiones": "2 veces por mano, 10 s cada una",
+    "pasos": [
+     "Siéntate con la espalda apoyada y los hombros relajados.",
+     "Extiende un brazo al frente con la palma hacia abajo.",
+     "Con la otra mano, lleva los dedos suavemente hacia atrás hasta sentir un estiramiento leve.",
+     "Mantén 10 segundos respirando con calma y cambia de mano."
+    ],
+    "seguridad": [
+     "Detente en cuanto sientas tensión fuerte o dolor.",
+     "No jales los dedos de forma brusca ni de uno en uno."
+    ],
+    "ilustracion": "dedos"
+   },
+   {
+    "id": "munecas",
+    "categoria": "manos",
+    "nombre": "Movilidad de muñecas",
+    "duracion_seg": 40,
+    "repeticiones": "5 círculos hacia cada lado",
+    "pasos": [
+     "Apoya los codos en el escritorio o junto al cuerpo, con los antebrazos relajados.",
+     "Cierra las manos sin apretar y dibuja círculos lentos con las muñecas.",
+     "Haz 5 giros hacia un lado y 5 hacia el otro.",
+     "Termina sacudiendo las manos con suavidad."
+    ],
+    "seguridad": [
+     "Movimientos lentos y de amplitud cómoda, sin forzar el final del recorrido.",
+     "Si hay hormigueo o dolor, suspende el ejercicio."
+    ],
+    "ilustracion": "munecas"
+   },
+   {
+    "id": "apertura",
+    "categoria": "manos",
+    "nombre": "Apertura y cierre de manos",
+    "duracion_seg": 30,
+    "repeticiones": "10 repeticiones lentas",
+    "pasos": [
+     "Extiende los brazos al frente o déjalos apoyados sobre las piernas.",
+     "Abre las manos separando bien los dedos.",
+     "Cierra suavemente formando un puño sin apretar.",
+     "Repite 10 veces a ritmo pausado."
+    ],
+    "seguridad": [
+     "No aprietes el puño con fuerza.",
+     "Suspende si aparece dolor, calambre o adormecimiento."
+    ],
+    "ilustracion": "apertura"
+   },
+   {
+    "id": "antebrazos",
+    "categoria": "manos",
+    "nombre": "Estiramiento de antebrazos",
+    "duracion_seg": 40,
+    "repeticiones": "15 s por posición y por brazo",
+    "pasos": [
+     "Extiende un brazo al frente con la palma hacia arriba.",
+     "Con la otra mano, lleva los dedos suavemente hacia abajo y mantén 15 segundos.",
+     "Gira la palma hacia abajo y lleva los dedos hacia ti con suavidad otros 15 segundos.",
+     "Repite con el otro brazo."
+    ],
+    "seguridad": [
+     "El codo puede quedar ligeramente flexionado; no lo bloquees.",
+     "El estiramiento debe sentirse leve, nunca doloroso."
+    ],
+    "ilustracion": "antebrazos"
+   },
+   {
+    "id": "relajmanos",
+    "categoria": "manos",
+    "nombre": "Relajación de manos",
+    "duracion_seg": 30,
+    "repeticiones": "20 a 30 segundos",
+    "pasos": [
+     "Deja los brazos sueltos a los lados o sobre las piernas.",
+     "Sacude las manos con suavidad durante unos 10 segundos.",
+     "Con el pulgar, masajea con presión ligera la palma de la otra mano y cambia.",
+     "Respira profundo y suelta la tensión."
+    ],
+    "seguridad": [
+     "Usa presión ligera; el masaje no debe doler.",
+     "No masajees zonas inflamadas o con dolor intenso."
+    ],
+    "ilustracion": "relajmanos"
+   },
+   {
+    "id": "cervical",
+    "categoria": "cuello",
+    "nombre": "Movilidad cervical suave",
+    "duracion_seg": 40,
+    "repeticiones": "4 repeticiones por lado",
+    "pasos": [
+     "Siéntate erguido con los hombros relajados y la mirada al frente.",
+     "Inclina lentamente la oreja hacia el hombro del mismo lado y mantén 5 segundos.",
+     "Vuelve al centro y gira la cabeza suavemente hacia un lado, sin forzar.",
+     "Repite hacia el otro lado."
+    ],
+    "seguridad": [
+     "Evita los giros completos de cuello y llevar la cabeza hacia atrás.",
+     "Movimientos lentos. Si hay mareo, dolor o adormecimiento, detente."
+    ],
+    "ilustracion": "cervical"
+   },
+   {
+    "id": "hombros",
+    "categoria": "cuello",
+    "nombre": "Rotación controlada de hombros",
+    "duracion_seg": 30,
+    "repeticiones": "10 giros hacia atrás y 10 hacia adelante",
+    "pasos": [
+     "Siéntate erguido con los brazos sueltos.",
+     "Sube los hombros hacia las orejas y llévalos hacia atrás dibujando un círculo lento.",
+     "Haz 10 giros y luego 10 hacia adelante.",
+     "Respira de forma constante durante el ejercicio."
+    ],
+    "seguridad": [
+     "Amplitud cómoda y sin tirones.",
+     "Suspende si sientes pinchazos en el hombro."
+    ],
+    "ilustracion": "hombros"
+   },
+   {
+    "id": "espalda",
+    "categoria": "cuello",
+    "nombre": "Estiramiento de espalda",
+    "duracion_seg": 40,
+    "repeticiones": "2 veces, 15 s cada una",
+    "pasos": [
+     "Entrelaza las manos al frente y estira los brazos con las palmas hacia afuera.",
+     "Redondea suavemente la espalda alta y baja la cabeza, sin dolor.",
+     "Mantén 15 segundos respirando y suelta.",
+     "Repite una vez más."
+    ],
+    "seguridad": [
+     "No rebotes ni jales con fuerza.",
+     "Si tienes una lesión de columna, consulta a tu médico o a la ARL antes de hacerlo."
+    ],
+    "ilustracion": "espalda"
+   },
+   {
+    "id": "tronco",
+    "categoria": "cuello",
+    "nombre": "Movilidad de tronco",
+    "duracion_seg": 40,
+    "repeticiones": "5 giros suaves por lado",
+    "pasos": [
+     "Siéntate al borde de la silla con los pies apoyados en el piso.",
+     "Cruza los brazos sobre el pecho.",
+     "Gira lentamente el tronco hacia un lado sin mover las caderas y vuelve al centro.",
+     "Repite hacia el otro lado."
+    ],
+    "seguridad": [
+     "Gira solo hasta donde resulte cómodo; no tuerzas la espalda de golpe.",
+     "Detente si hay dolor lumbar."
+    ],
+    "ilustracion": "tronco"
+   },
+   {
+    "id": "relajhombros",
+    "categoria": "cuello",
+    "nombre": "Relajación de hombros",
+    "duracion_seg": 30,
+    "repeticiones": "8 repeticiones",
+    "pasos": [
+     "Siéntate con la espalda apoyada y los brazos relajados.",
+     "Sube los hombros hacia las orejas y mantén 3 segundos.",
+     "Suéltalos de golpe suave, dejando caer el peso de los brazos.",
+     "Repite 8 veces respirando profundo."
+    ],
+    "seguridad": [
+     "No mantengas la tensión más de unos segundos.",
+     "Mantén el cuello relajado durante el ejercicio."
+    ],
+    "ilustracion": "relajhombros"
+   },
+   {
+    "id": "regla202020",
+    "categoria": "vista",
+    "nombre": "Regla 20-20-20",
+    "duracion_seg": 20,
+    "repeticiones": "Cada 20 minutos de pantalla",
+    "pasos": [
+     "Cada 20 minutos de trabajo frente a la pantalla, aparta la vista del monitor.",
+     "Mira un objeto que esté a unos 6 metros (20 pies) de distancia.",
+     "Mantén la mirada allí durante 20 segundos.",
+     "Vuelve al trabajo; si puedes, parpadea varias veces."
+    ],
+    "seguridad": [
+     "Elige un punto lejano que no sea una luz intensa ni el sol.",
+     "No sustituye las pausas activas ni la consulta con optometría si hay molestias persistentes."
+    ],
+    "ilustracion": "regla"
+   },
+   {
+    "id": "parpadeo",
+    "categoria": "vista",
+    "nombre": "Parpadeo consciente",
+    "duracion_seg": 20,
+    "repeticiones": "10 parpadeos completos",
+    "pasos": [
+     "Siéntate cómodo y relaja la cara.",
+     "Parpadea lentamente 10 veces cerrando los párpados por completo.",
+     "Al terminar, cierra los ojos 2 segundos.",
+     "Repite si sientes sequedad."
+    ],
+    "seguridad": [
+     "Si la sequedad es frecuente, consulta a un profesional de la salud visual.",
+     "No te frotes los ojos."
+    ],
+    "ilustracion": "parpadeo"
+   },
+   {
+    "id": "descansovisual",
+    "categoria": "vista",
+    "nombre": "Descanso visual",
+    "duracion_seg": 30,
+    "repeticiones": "30 segundos",
+    "pasos": [
+     "Frota las palmas entre sí para entibiarlas.",
+     "Cierra los ojos y cúbrelos con las palmas sin presionar los globos oculares.",
+     "Respira lento durante 30 segundos mirando la oscuridad.",
+     "Retira las manos y abre los ojos despacio."
+    ],
+    "seguridad": [
+     "Nunca presiones los ojos con las manos.",
+     "Si usas lentes de contacto, retíralos si te generan molestia antes de cubrirte los ojos."
+    ],
+    "ilustracion": "descansovisual"
+   },
+   {
+    "id": "enfoque",
+    "categoria": "vista",
+    "nombre": "Cambio de enfoque",
+    "duracion_seg": 30,
+    "repeticiones": "5 cambios de enfoque",
+    "pasos": [
+     "Extiende un dedo a unos 30 cm de tu cara y mira la punta durante 3 segundos.",
+     "Luego mira un objeto lejano durante 3 segundos.",
+     "Alterna cerca y lejos 5 veces.",
+     "Descansa la vista con un parpadeo lento."
+    ],
+    "seguridad": [
+     "Hazlo sin esfuerzo; el enfoque no debe doler.",
+     "Detente si ves doble o sientes mareo."
+    ],
+    "ilustracion": "enfoque"
+   },
+   {
+    "id": "relajocular",
+    "categoria": "vista",
+    "nombre": "Relajación ocular",
+    "duracion_seg": 30,
+    "repeticiones": "3 recorridos por dirección",
+    "pasos": [
+     "Mantén la cabeza quieta y relajada.",
+     "Mueve los ojos lentamente hacia arriba, abajo, izquierda y derecha.",
+     "Haz 3 recorridos en cada dirección sin forzar.",
+     "Cierra los ojos 5 segundos al terminar."
+    ],
+    "seguridad": [
+     "Movimientos lentos y cómodos.",
+     "Suspende si hay dolor de cabeza, mareo o molestia ocular."
+    ],
+    "ilustracion": "relajocular"
+   }
+  ],
+  "aviso": "Las pausas activas son orientativas y no reemplazan la valoración médica. Realiza los movimientos de forma lenta y suave; si generan dolor, mareo o molestias, suspéndelos y consulta a tu médico o a la ARL. Las ilustraciones son pictogramas esquemáticos."
+ },
+ "temporizador_defecto": {
+  "visual_min": 20,
+  "descanso_visual_seg": 20,
+  "pausa_min": 60,
+  "pausa_duracion_min": 5
+ },
+ "puesto": {
+  "apartados": [
+   {
+    "id": "silla",
+    "letra": "A",
+    "titulo": "Silla ergonómica",
+    "resumen": "La silla debe permitir sostener la postura durante varias horas sin tensión.",
+    "recomendaciones": [
+     "Altura regulable para que los pies queden apoyados en el suelo y los muslos casi horizontales.",
+     "Soporte lumbar que acompañe la curva natural de la espalda baja.",
+     "Respaldo que sostenga la espalda y permita apoyarse al trabajar.",
+     "Apoyabrazos ajustables que mantengan los hombros relajados.",
+     "Pies apoyados en el suelo o en un reposapiés cuando la altura del escritorio lo requiera."
+    ],
+    "base_normativa": [
+     {
+      "tipo": "tecnica",
+      "texto": "Las medidas de silla son recomendaciones ergonómicas generales; las normas citadas no fijan medidas exactas de silla."
+     },
+     {
+      "tipo": "normativa",
+      "texto": "El empleador debe controlar los peligros biomecánicos identificados aplicando la jerarquía de controles (Decreto 1072 de 2015, art. 2.2.4.6.24)."
+     }
+    ]
+   },
+   {
+    "id": "escritorio",
+    "letra": "B",
+    "titulo": "Escritorio",
+    "resumen": "La superficie y el espacio libre influyen en la postura de brazos, piernas y cuello.",
+    "recomendaciones": [
+     "Altura que permita apoyar los antebrazos casi a la altura del codo sin elevar los hombros.",
+     "Espacio libre bajo la mesa para las piernas, sin cajones ni cables que estorben.",
+     "Superficie organizada: lo de uso frecuente al alcance y lo de uso ocasional más lejos.",
+     "Equipos ubicados de forma que no obliguen a girar el tronco ni el cuello de forma sostenida."
+    ],
+    "base_normativa": [
+     {
+      "tipo": "tecnica",
+      "texto": "Las dimensiones se ajustan a cada trabajador; son valores orientativos, no obligatorios."
+     },
+     {
+      "tipo": "normativa",
+      "texto": "La Resolución 2400 de 1979 contiene disposiciones sobre orden, limpieza y condiciones de los establecimientos de trabajo."
+     }
+    ]
+   },
+   {
+    "id": "monitor",
+    "letra": "C",
+    "titulo": "Monitor",
+    "resumen": "La posición del monitor condiciona el cuello y la fatiga visual.",
+    "recomendaciones": [
+     "Ubicado frente al trabajador, sin obligar a girar el cuello.",
+     "Borde superior de la pantalla aproximadamente a la altura de los ojos o ligeramente por debajo.",
+     "Distancia visual cómoda, generalmente de 50 a 70 cm, ajustable según las condiciones del trabajador.",
+     "Evitar reflejos y deslumbramientos: pantalla perpendicular a las ventanas y sin luminarias reflejándose."
+    ],
+    "base_normativa": [
+     {
+      "tipo": "tecnica",
+      "texto": "La distancia de 50 a 70 cm es un rango orientativo; se ajusta a la persona y a la tarea."
+     },
+     {
+      "tipo": "normativa",
+      "texto": "Los peligros de carga visual identificados deben ser evaluados y controlados dentro del SG-SST (Decreto 1072 de 2015)."
+     }
+    ]
+   },
+   {
+    "id": "teclado",
+    "letra": "D",
+    "titulo": "Teclado y mouse",
+    "resumen": "Una posición neutra de muñecas y brazos previene molestias musculoesqueléticas.",
+    "recomendaciones": [
+     "Teclado y mouse a una altura que permita mantener las muñecas en posición neutra, sin extensión ni desviaciones.",
+     "Mouse cerca del teclado para no estirar el brazo.",
+     "Codos cerca del cuerpo y hombros relajados.",
+     "Alternar posturas y hacer pausas activas de manos y muñecas."
+    ],
+    "base_normativa": [
+     {
+      "tipo": "tecnica",
+      "texto": "La ubicación de periféricos es una recomendación ergonómica general."
+     },
+     {
+      "tipo": "normativa",
+      "texto": "Las enfermedades por posturas y movimientos repetitivos están en la tabla de enfermedades laborales (Decreto 1477 de 2014, modificado por el Decreto 676 de 2020)."
+     }
+    ]
+   },
+   {
+    "id": "iluminacion",
+    "letra": "E",
+    "titulo": "Iluminación",
+    "resumen": "La luz debe ser suficiente para la tarea sin producir reflejos.",
+    "recomendaciones": [
+     "Iluminación suficiente para leer pantalla y documentos sin forzar la vista.",
+     "Aprovechar la luz natural, ubicando el monitor de forma lateral a las ventanas.",
+     "Evitar reflejos directos en el monitor con cortinas, persianas o reubicando luminarias.",
+     "Usar iluminación complementaria de escritorio cuando sea necesaria."
+    ],
+    "base_normativa": [
+     {
+      "tipo": "tecnica",
+      "texto": "No se fija aquí un valor numérico de iluminación; conviene medirla con luxómetro y compararla con el valor exigido para la tarea."
+     },
+     {
+      "tipo": "normativa",
+      "texto": "La Resolución 2400 de 1979 exige condiciones de iluminación adecuadas; los niveles se definen en el reglamento técnico de iluminación aplicable (RETILAP), cuya vigencia debe confirmarse."
+     }
+    ]
+   },
+   {
+    "id": "cables",
+    "letra": "F",
+    "titulo": "Gestión de cables",
+    "resumen": "Los cables desordenados causan caídas y conexiones eléctricas inseguras.",
+    "recomendaciones": [
+     "Cables organizados y recogidos con canaletas o sujetacables.",
+     "Regletas adecuadas, con protección, y con una carga acorde con su capacidad.",
+     "Evitar conexiones sobrecargadas o encadenadas.",
+     "No dejar cables atravesando zonas de circulación."
+    ],
+    "base_normativa": [
+     {
+      "tipo": "tecnica",
+      "texto": "La organización de cables y el uso de regletas son buenas prácticas de orden y seguridad."
+     },
+     {
+      "tipo": "normativa",
+      "texto": "Las instalaciones eléctricas deben cumplir el RETIE (Resolución 40117 de 2024 de MinMinas; verificar el texto aplicable)."
+     }
+    ]
+   },
+   {
+    "id": "ambiente",
+    "letra": "G",
+    "titulo": "Organización y ambiente",
+    "resumen": "El ambiente influye en la concentración, el confort y la salud.",
+    "recomendaciones": [
+     "Temperatura y ventilación adecuadas al tipo de trabajo, sin corrientes de aire directas.",
+     "Bajo nivel de ruido; separar los equipos ruidosos del puesto.",
+     "Orden y limpieza permanentes.",
+     "Elementos de trabajo correctamente distribuidos y a la altura apropiada."
+    ],
+    "base_normativa": [
+     {
+      "tipo": "tecnica",
+      "texto": "No se proponen valores numéricos de temperatura o ruido; si hay molestias se solicita una medición."
+     },
+     {
+      "tipo": "normativa",
+      "texto": "La Resolución 2400 de 1979 establece disposiciones sobre condiciones ambientales; la Resolución 2646 de 2008 y la Resolución 2764 de 2022 regulan el riesgo psicosocial y la Ley 2191 de 2022 la desconexión laboral."
+     }
+    ]
+   }
+  ],
+  "marco": [
+   {
+    "norma": "Decreto 1072 de 2015",
+    "tipo": "Obligación legal",
+    "uso": "SG-SST; art. 2.2.4.6.24 (jerarquía de controles)."
+   },
+   {
+    "norma": "Resolución 0312 de 2019",
+    "tipo": "Obligación legal",
+    "uso": "Estándares mínimos del SG-SST según el tamaño de la empresa."
+   },
+   {
+    "norma": "Resolución 2400 de 1979",
+    "tipo": "Obligación legal",
+    "uso": "Disposiciones sobre higiene y seguridad en los establecimientos de trabajo."
+   },
+   {
+    "norma": "Resolución 2646 de 2008 y Resolución 2764 de 2022",
+    "tipo": "Obligación legal",
+    "uso": "Factores de riesgo psicosocial y batería de instrumentos."
+   },
+   {
+    "norma": "Ley 2191 de 2022",
+    "tipo": "Obligación legal",
+    "uso": "Desconexión laboral."
+   },
+   {
+    "norma": "RETIE (Resolución 40117 de 2024, MinMinas)",
+    "tipo": "Obligación legal",
+    "uso": "Instalaciones eléctricas; verificar el texto aplicable."
+   },
+   {
+    "norma": "Ley 1355 de 2009, art. 5",
+    "tipo": "Recomendación (sin reglamentación detallada)",
+    "uso": "Promoción de las pausas activas."
+   },
+   {
+    "norma": "GTC 45",
+    "tipo": "Guía técnica",
+    "uso": "Metodología para identificar peligros y valorar riesgos; no es una norma de obligatorio cumplimiento por sí misma."
+   }
+  ],
+  "nota": "Las recomendaciones técnicas son orientativas y deben ajustarse a cada trabajador. Solo se marca como requisito normativo lo que una norma exige; las cifras de distancia son referencias generales."
+ },
+ "qa": {
+  "categorias": [
+   {
+    "id": "fis",
+    "nombre": "Ergonomía física",
+    "descripcion": "Postura, mobiliario y condiciones del puesto.",
+    "preguntas": [
+     {
+      "id": "fis1",
+      "texto": "¿La silla permite mantener una postura adecuada?",
+      "recomendacion": "Ajustar o reemplazar la silla (altura, profundidad y respaldo) para que la persona mantenga pies apoyados y espalda sostenida."
+     },
+     {
+      "id": "fis2",
+      "texto": "¿El trabajador cuenta con soporte lumbar?",
+      "recomendacion": "Proveer silla con soporte lumbar regulable o un soporte complementario; verificar su ajuste con el trabajador."
+     },
+     {
+      "id": "fis3",
+      "texto": "¿El monitor está ubicado correctamente?",
+      "recomendacion": "Ubicarlo frente al trabajador, con el borde superior a la altura de los ojos o algo por debajo y a una distancia cómoda (orientativa: 50 a 70 cm)."
+     },
+     {
+      "id": "fis4",
+      "texto": "¿El teclado y mouse permiten una posición cómoda?",
+      "recomendacion": "Acercar teclado y mouse al cuerpo, mantener muñecas en posición neutra y apoyar los antebrazos sin elevar los hombros."
+     },
+     {
+      "id": "fis5",
+      "texto": "¿Los cables están organizados?",
+      "recomendacion": "Recoger y canalizar los cables, evitar que crucen zonas de paso y no sobrecargar regletas."
+     },
+     {
+      "id": "fis6",
+      "texto": "¿Existe espacio suficiente para trabajar?",
+      "recomendacion": "Despejar la superficie y el espacio para las piernas; redistribuir los elementos de uso frecuente al alcance."
+     },
+     {
+      "id": "fis7",
+      "texto": "¿La iluminación es adecuada?",
+      "recomendacion": "Revisar iluminación general y de tarea; evitar reflejos en pantalla y solicitar medición si hay molestias visuales."
+     }
+    ]
+   },
+   {
+    "id": "cog",
+    "nombre": "Ergonomía cognitiva",
+    "descripcion": "Claridad de tareas, carga mental e interrupciones.",
+    "preguntas": [
+     {
+      "id": "cog1",
+      "texto": "¿Las tareas están claramente definidas?",
+      "recomendacion": "Definir por escrito las tareas, responsables y criterios de terminado (por ejemplo, en el tablero de trabajo del equipo)."
+     },
+     {
+      "id": "cog2",
+      "texto": "¿El trabajador conoce las prioridades?",
+      "recomendacion": "Acordar y comunicar prioridades al inicio del ciclo de trabajo y cuando cambien."
+     },
+     {
+      "id": "cog3",
+      "texto": "¿Las instrucciones de desarrollo son comprensibles?",
+      "recomendacion": "Estandarizar la forma de documentar las instrucciones y verificar que quien recibe la tarea la entendió."
+     },
+     {
+      "id": "cog4",
+      "texto": "¿Se evitan interrupciones innecesarias?",
+      "recomendacion": "Acordar franjas de trabajo concentrado y canales para consultas no urgentes."
+     },
+     {
+      "id": "cog5",
+      "texto": "¿Existe claridad en los requisitos del software?",
+      "recomendacion": "Validar los requisitos con el cliente o líder antes de desarrollar y registrar los cambios aprobados."
+     },
+     {
+      "id": "cog6",
+      "texto": "¿El trabajador dispone de tiempo suficiente para realizar sus tareas?",
+      "recomendacion": "Revisar la estimación de tiempos y la carga asignada; ajustar plazos o recursos cuando no sean realistas."
+     },
+     {
+      "id": "cog7",
+      "texto": "¿La carga mental es razonable?",
+      "recomendacion": "Distribuir la carga, limitar tareas simultáneas y programar pausas; escuchar al trabajador sobre su percepción de carga."
+     }
+    ]
+   },
+   {
+    "id": "psi",
+    "nombre": "Riesgo psicosocial",
+    "descripcion": "Organización del trabajo, jornada, comunicación y apoyo.",
+    "preguntas": [
+     {
+      "id": "psi1",
+      "texto": "¿Existe una distribución adecuada de las tareas?",
+      "recomendacion": "Revisar la asignación de tareas entre el equipo para equilibrar la carga y evitar sobrecarga de personas concretas."
+     },
+     {
+      "id": "psi2",
+      "texto": "¿Se evitan jornadas excesivamente prolongadas?",
+      "recomendacion": "Controlar la duración de la jornada y las horas extra; verificar el cumplimiento de la normativa laboral aplicable y la política de desconexión laboral."
+     },
+     {
+      "id": "psi3",
+      "texto": "¿El trabajador cuenta con descansos?",
+      "recomendacion": "Garantizar pausas durante la jornada (incluidas pausas activas) y respetar los tiempos de descanso."
+     },
+     {
+      "id": "psi4",
+      "texto": "¿Existe comunicación adecuada con el equipo?",
+      "recomendacion": "Establecer espacios regulares de comunicación y canales claros para reportar dificultades."
+     },
+     {
+      "id": "psi5",
+      "texto": "¿Se identifican situaciones de estrés laboral?",
+      "recomendacion": "Aplicar la evaluación de factores de riesgo psicosocial que corresponda y hacer seguimiento a las señales de estrés con el Responsable de SST."
+     },
+     {
+      "id": "psi6",
+      "texto": "¿Hay claridad sobre las responsabilidades?",
+      "recomendacion": "Documentar funciones y responsabilidades de cada cargo y comunicarlas."
+     },
+     {
+      "id": "psi7",
+      "texto": "¿Existe apoyo del líder o supervisor?",
+      "recomendacion": "Promover la retroalimentación periódica y la disponibilidad del líder para resolver obstáculos."
+     }
+    ]
+   },
+   {
+    "id": "vis",
+    "nombre": "Fatiga visual",
+    "descripcion": "Descansos, brillo, reflejos y distancia a la pantalla.",
+    "preguntas": [
+     {
+      "id": "vis1",
+      "texto": "¿Se realizan descansos visuales?",
+      "recomendacion": "Programar descansos visuales durante la jornada con el temporizador de la plataforma."
+     },
+     {
+      "id": "vis2",
+      "texto": "¿Se aplica la regla 20-20-20?",
+      "recomendacion": "Recordar y practicar la regla 20-20-20 (cada 20 minutos, mirar a 6 m durante 20 s)."
+     },
+     {
+      "id": "vis3",
+      "texto": "¿La pantalla tiene un brillo adecuado?",
+      "recomendacion": "Ajustar el brillo y el contraste a la iluminación del lugar; evitar pantallas muy brillantes u oscuras."
+     },
+     {
+      "id": "vis4",
+      "texto": "¿Se evitan reflejos?",
+      "recomendacion": "Reubicar el monitor respecto a ventanas y luminarias; usar cortinas o persianas y, si se requiere, filtros o iluminación indirecta."
+     },
+     {
+      "id": "vis5",
+      "texto": "¿La distancia al monitor es cómoda?",
+      "recomendacion": "Ajustar la distancia (orientativa: 50 a 70 cm) según la comodidad y las necesidades del trabajador; consultar optometría si hay molestias."
+     }
+    ]
+   },
+   {
+    "id": "seg",
+    "nombre": "Seguridad del puesto",
+    "descripcion": "Instalaciones, circulación y recursos de emergencia.",
+    "preguntas": [
+     {
+      "id": "seg1",
+      "texto": "¿Las conexiones eléctricas están en buen estado?",
+      "recomendacion": "Retirar de uso cables y conexiones deterioradas y reemplazarlos; solicitar revisión a una persona competente en electricidad."
+     },
+     {
+      "id": "seg2",
+      "texto": "¿Las regletas se utilizan correctamente?",
+      "recomendacion": "No encadenar regletas ni sobrecargarlas; usar regletas con protección y verificar la carga con un técnico competente."
+     },
+     {
+      "id": "seg3",
+      "texto": "¿Las rutas de circulación están despejadas?",
+      "recomendacion": "Retirar obstáculos, recoger cables y mantener los pasillos libres y señalizados."
+     },
+     {
+      "id": "seg4",
+      "texto": "¿El extintor está accesible?",
+      "recomendacion": "Despejar el acceso, señalizar el extintor y verificar su ubicación, fecha de revisión y estado."
+     },
+     {
+      "id": "seg5",
+      "texto": "¿El botiquín está disponible y señalizado?",
+      "recomendacion": "Ubicar y señalizar el botiquín; revisar su contenido y vigencia con la ARL."
+     },
+     {
+      "id": "seg6",
+      "texto": "¿El trabajador conoce las rutas de evacuación?",
+      "recomendacion": "Socializar las rutas y puntos de encuentro, publicar el plano y realizar simulacros."
+     }
+    ]
+   }
+  ]
+ }
+}
